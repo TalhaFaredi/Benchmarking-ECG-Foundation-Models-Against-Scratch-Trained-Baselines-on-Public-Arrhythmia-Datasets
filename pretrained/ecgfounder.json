@@ -1,0 +1,9 @@
+{
+  "repository": "PKUDigitalHealth/ECGFounder",
+  "revision": "d9b1793951b2342f5f7e84f1ac03cd37f8a08724",
+  "filename": "1_lead_ECGFounder.pth",
+  "sha256": "f863a38897fb49a27fec7e44008ea3c7bdbd29c77fa4a02ecbb8c56df4f37603",
+  "bytes": 369807481,
+  "gated": false,
+  "license": "mit"
+}

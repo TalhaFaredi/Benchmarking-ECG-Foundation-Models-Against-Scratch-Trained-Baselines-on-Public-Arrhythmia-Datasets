@@ -1,0 +1,11 @@
+{
+  "repository": "Nokia-Bell-Labs/ecg-foundation-model",
+  "commit": "0a1156edd082f6ce56e6edc2948b38ec98cfa6e6",
+  "zenodo_record": "17572734",
+  "filename": "clef_medium.ckpt",
+  "url": "https://zenodo.org/records/17572734/files/clef_medium.ckpt?download=1",
+  "bytes": 367940079,
+  "md5": "781eed16d190ef97733994cd2d01d1ff",
+  "sha256": "51aa5ca6a0d98393ee6ce5acbb24e2c376d79fa8747892ecaf6a0fef61a01917",
+  "license": {}
+}

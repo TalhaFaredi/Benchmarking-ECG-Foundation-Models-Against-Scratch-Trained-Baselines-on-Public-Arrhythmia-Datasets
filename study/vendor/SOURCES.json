@@ -1,0 +1,31 @@
+{
+  "resnet-baseline/net1d.py": {
+    "sha256": "3ad0eceb458bbd58dba6e56714d8ddfc01263ed25fb7db082ea1fe34f274b9ac",
+    "adaptation": "scratch_net1d.py",
+    "adaptation_sha256": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6"
+  },
+  "resnet-baseline/resnet_transformer.py": {
+    "sha256": "f738a243697fbbb112b2ef8851f2ff111e3e88802c0bf6cc72a723853ffa37e8",
+    "adaptation": "long_transformer.py",
+    "adaptation_sha256": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1"
+  },
+  "resnet-baseline/cnn_bigru.py": {
+    "sha256": "1a037c5d0ed8eab3cd1e5f3aa694e6d256debbf2fafd89267fa939f9f66c35ea",
+    "adaptation": "cnn_bigru.py",
+    "adaptation_sha256": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548"
+  },
+  "ecgfounder-finetuning/upstream/net1d.py": {
+    "sha256": "832bf90e05e20e62db6f9c7007acf7f0b1f739938ab80fa9b2c1ad438e8da7f7",
+    "adaptation": "foundation_net1d.py",
+    "adaptation_sha256": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0"
+  },
+  "nokia-clef-finetuning/upstream/clef/baselines/models/CLEF.py": {
+    "sha256": "97f6965dbc70593f2f09893d7dd8f55afa4c0734a6f7ce8004c235944c982e48"
+  },
+  "ecgfounder-finetuning/model.py": {
+    "sha256": "5a7ca6bd8b56f9c98150664813a8b7623519ca518019f4958eb1309106e8e29c"
+  },
+  "nokia-clef-finetuning/model.py": {
+    "sha256": "8beaeecc579dce774493e331086254d0fbe1d0062b0b56d12673dbec9f1b8102"
+  }
+}

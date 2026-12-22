@@ -1,0 +1,18 @@
+{
+  "study": "Shared models: one model per architecture trained on all six datasets together, each dataset on its native leads",
+  "version": 1,
+  "inherits": "Everything not listed here (windows, labels, splits, preprocessing, optimizer, learning rates, loss weights, augmentation, early stopping, decision rule, bootstrap) is taken unchanged from study/protocol.json.",
+
+  "input_layers": "One first convolution for one-lead datasets and one for two-lead datasets. All later layers are shared by all datasets.",
+  "output_layers": "One linear layer per task: beat (MITDB, SVDB), af (AFDB, LTAFDB, Icentia11k), cinc (CinC 2017).",
+
+  "windows_per_dataset_and_step": 64,
+  "steps_per_epoch": 1000,
+  "max_epochs": 30,
+  "batch_rule": "Every step uses 64 training windows of each of the six datasets (384 in total), so that a large dataset cannot dominate. The windows of a dataset are used in a random order without replacement; when all have been used, a new random order starts.",
+  "loss_rule": "Class-weighted cross-entropy per dataset (same class weights as the separate models), then the unweighted mean over the six datasets.",
+  "selection_metric": "Unweighted mean of the six validation macro-F1 scores. One epoch, and so one set of weights, is selected for all datasets.",
+
+  "pilot": {"seed": 42, "epochs": 3, "steps_per_epoch": 8},
+  "workers": 2
+}
