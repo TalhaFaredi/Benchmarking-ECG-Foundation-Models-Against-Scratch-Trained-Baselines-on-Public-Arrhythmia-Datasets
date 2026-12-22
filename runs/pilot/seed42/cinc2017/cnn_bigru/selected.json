@@ -1,0 +1,12 @@
+{
+  "job": "seed42_cinc2017_cnn_bigru",
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.19236111111111112,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "775d242ba403f8b0d2b63f78b2e88f1d7a26ca204aa0eddfaaf345e80304e1be",
+  "train_seconds": 2.1,
+  "val_seconds": 0.9,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:24:04+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "job": "seed42_afdb_resnet",
+  "seed": 42,
+  "dataset": "afdb",
+  "model": "resnet",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 2,
+  "input_hz": 250,
+  "input_shape": [
+    2,
+    2500
+  ],
+  "parameters": 1636866,
+  "pretrained_parameters": 0,
+  "train_windows": 62242,
+  "val_windows": 3682,
+  "train_subjects": 17,
+  "val_subjects": 1,
+  "train_class_counts": [
+    41246,
+    20996
+  ],
+  "class_weights": [
+    0.8686320781707764,
+    1.217470645904541
+  ],
+  "batch_size": 256,
+  "max_epochs": 3,
+  "min_epochs": 3,
+  "patience": 3,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": true,
+  "cache_manifest_sha256": "4f86c616ca99f4df402d947b78641b267fec995d927f2afc9f266972b9fcb636",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T08:22:14+00:00"
+}

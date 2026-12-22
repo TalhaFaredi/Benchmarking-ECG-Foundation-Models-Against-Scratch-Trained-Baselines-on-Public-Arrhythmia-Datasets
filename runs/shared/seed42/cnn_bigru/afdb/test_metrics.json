@@ -1,0 +1,69 @@
+{
+  "job": "shared_seed42_cnn_bigru",
+  "seed": 42,
+  "dataset": "afdb",
+  "model": "cnn_bigru",
+  "pilot": false,
+  "scored_unit": "window",
+  "test_windows": 11046,
+  "test_units": 11046,
+  "test_subjects": 3,
+  "test_set_sha256": "059487260a3a68d7a1507012c4caefb421a328bc77e6674f131cf9a29a56556a",
+  "best_sha256": "a90d8e1cd888bf771e50bb74c2f3e5566be989ab56a7f723e3230c5d5a521642",
+  "probabilities_sha256": "b0e476cf4d2e0a205644972f899cb238c0cc098378c43f8fa890d08fd83b07e1",
+  "best_epoch": 10,
+  "evaluated_utc": "2026-12-21T07:00:35+00:00",
+  "n": 11046,
+  "accuracy": 0.9302915082382763,
+  "macro_f1": 0.9244231599294375,
+  "balanced_accuracy": 0.9360947217916438,
+  "macro_auroc": 0.9813192194728992,
+  "macro_auprc": 0.97893287773216,
+  "weighted_f1": 0.9311036967956401,
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "confusion": [
+    [
+      3599,
+      172
+    ],
+    [
+      598,
+      6677
+    ]
+  ],
+  "per_class": [
+    {
+      "label": "non-AF",
+      "support": 3771,
+      "predicted": 4197,
+      "tp": 3599,
+      "fp": 598,
+      "fn": 172,
+      "tn": 6677,
+      "precision": 0.8575172742435073,
+      "recall": 0.9543887562980642,
+      "specificity": 0.9178006872852233,
+      "f1": 0.9033634538152611,
+      "auroc": 0.9813192194728991,
+      "auprc": 0.9705643018356626
+    },
+    {
+      "label": "AF",
+      "support": 7275,
+      "predicted": 6849,
+      "tp": 6677,
+      "fp": 172,
+      "fn": 598,
+      "tn": 3599,
+      "precision": 0.9748868447948605,
+      "recall": 0.9178006872852233,
+      "specificity": 0.9543887562980642,
+      "f1": 0.9454828660436138,
+      "auroc": 0.9813192194728992,
+      "auprc": 0.9873014536286574
+    }
+  ]
+}

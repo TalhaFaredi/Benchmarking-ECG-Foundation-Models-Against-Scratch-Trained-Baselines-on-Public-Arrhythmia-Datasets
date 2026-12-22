@@ -1,0 +1,12 @@
+{
+  "job": "seed44_mitdb_cnn_bigru",
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.6395710605709423,
+  "epochs_run": 12,
+  "stopped_early": true,
+  "best_sha256": "f8165dd433f5e293ba6390dae15cc348b42dd1f5d4c6d0e7343645e95c17f069",
+  "train_seconds": 143.1,
+  "val_seconds": 11.3,
+  "pilot": false,
+  "finished_utc": "2026-12-18T18:28:28+00:00"
+}

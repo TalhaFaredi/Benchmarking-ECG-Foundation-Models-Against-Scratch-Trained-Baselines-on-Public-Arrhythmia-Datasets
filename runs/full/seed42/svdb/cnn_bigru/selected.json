@@ -1,0 +1,12 @@
+{
+  "job": "seed42_svdb_cnn_bigru",
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.7472943884763699,
+  "epochs_run": 8,
+  "stopped_early": true,
+  "best_sha256": "e6500fb20885957f661085da5442a98ee39e95dcdaa4fd0230befc302d2e0d20",
+  "train_seconds": 326.1,
+  "val_seconds": 17.4,
+  "pilot": false,
+  "finished_utc": "2026-12-18T09:42:59+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "job": "seed43_cinc2017_clef",
+  "seed": 43,
+  "dataset": "cinc2017",
+  "model": "clef",
+  "task": "cinc",
+  "labels": [
+    "N",
+    "A",
+    "O",
+    "~"
+  ],
+  "channels": 1,
+  "input_hz": 500,
+  "input_shape": [
+    1,
+    5000
+  ],
+  "parameters": 30658100,
+  "pretrained_parameters": 30654000,
+  "train_windows": 20059,
+  "val_windows": 4353,
+  "train_subjects": 5968,
+  "val_subjects": 1280,
+  "train_class_counts": [
+    11781,
+    1788,
+    5971,
+    519
+  ],
+  "class_weights": [
+    0.652429461479187,
+    1.6747149229049683,
+    0.9164338111877441,
+    3.108429193496704
+  ],
+  "batch_size": 256,
+  "max_epochs": 77,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 2,
+  "learning_rates": {
+    "new": 0.0003,
+    "pretrained": 1e-05
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "f00f555570ce5568c9115aed6728a34f46b358dd004b6d1c0699add7f6ec82db",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-19T03:09:41+00:00"
+}

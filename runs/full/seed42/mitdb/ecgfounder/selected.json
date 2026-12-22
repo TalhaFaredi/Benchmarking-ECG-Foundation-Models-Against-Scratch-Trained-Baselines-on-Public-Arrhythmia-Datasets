@@ -1,0 +1,12 @@
+{
+  "job": "seed42_mitdb_ecgfounder",
+  "best_epoch": 18,
+  "best_val_macro_f1": 0.6894780672613751,
+  "epochs_run": 24,
+  "stopped_early": true,
+  "best_sha256": "0ab2c04b3154ad6c8fdc0a1db6ae96ab2ea350cca1d735289f818168bdc352b3",
+  "train_seconds": 1637.4,
+  "val_seconds": 167.8,
+  "pilot": false,
+  "finished_utc": "2026-12-18T08:58:18+00:00"
+}

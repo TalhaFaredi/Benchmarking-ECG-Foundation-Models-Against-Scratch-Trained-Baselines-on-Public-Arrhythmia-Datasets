@@ -1,0 +1,12 @@
+{
+  "job": "seed43_afdb_resnet",
+  "best_epoch": 4,
+  "best_val_macro_f1": 0.9457009544080783,
+  "epochs_run": 10,
+  "stopped_early": true,
+  "best_sha256": "a5857707fbfa8b60d65563e0f5dc9fc10a6dcf240bbc37c1ca5a7f40e96ea2c7",
+  "train_seconds": 405.0,
+  "val_seconds": 14.7,
+  "pilot": false,
+  "finished_utc": "2026-12-18T14:47:21+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "job": "seed44_ltafdb_resnet_transformer",
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.9736468582383981,
+  "epochs_run": 8,
+  "stopped_early": true,
+  "best_sha256": "2e219c0a283641c3d49d99eb56b4d552b4b16336a5775f0e564b2fe1b91a4c3f",
+  "train_seconds": 1196.2,
+  "val_seconds": 283.1,
+  "pilot": false,
+  "finished_utc": "2026-12-18T20:51:51+00:00"
+}

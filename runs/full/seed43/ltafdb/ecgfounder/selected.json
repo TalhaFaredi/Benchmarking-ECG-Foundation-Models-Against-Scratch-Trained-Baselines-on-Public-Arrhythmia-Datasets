@@ -1,0 +1,12 @@
+{
+  "job": "seed43_ltafdb_ecgfounder",
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.9779875917635928,
+  "epochs_run": 12,
+  "stopped_early": true,
+  "best_sha256": "9571b95e5fa2276ea9253c887ca1299f1db4938746cb38f5feb50a75d9abf5e6",
+  "train_seconds": 2787.8,
+  "val_seconds": 935.9,
+  "pilot": false,
+  "finished_utc": "2026-12-19T01:36:12+00:00"
+}

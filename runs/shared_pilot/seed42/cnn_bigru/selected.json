@@ -1,0 +1,20 @@
+{
+  "job": "shared_seed42_cnn_bigru",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.3960108203557681,
+  "best_val_macro_f1_per_dataset": {
+    "mitdb": 0.5581534995749775,
+    "svdb": 0.39921276531322863,
+    "afdb": 0.2836575875486381,
+    "ltafdb": 0.47120344851953927,
+    "icentia11k": 0.4714765100671141,
+    "cinc2017": 0.19236111111111112
+  },
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "65d5aa09e722a0042ba70d4c18512705baafb579987361115628194b563cc041",
+  "train_seconds": 1.4,
+  "val_seconds": 2.7,
+  "pilot": true,
+  "finished_utc": "2026-12-21T02:23:11+00:00"
+}

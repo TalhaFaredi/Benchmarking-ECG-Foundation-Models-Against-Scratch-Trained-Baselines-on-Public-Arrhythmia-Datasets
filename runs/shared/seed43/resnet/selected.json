@@ -1,0 +1,20 @@
+{
+  "job": "shared_seed43_resnet",
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.8543158943780277,
+  "best_val_macro_f1_per_dataset": {
+    "mitdb": 0.798722851322306,
+    "svdb": 0.7576102251560246,
+    "afdb": 0.987308751925509,
+    "ltafdb": 0.9543477262424815,
+    "icentia11k": 0.9498708930440501,
+    "cinc2017": 0.6780349185777942
+  },
+  "epochs_run": 18,
+  "stopped_early": true,
+  "best_sha256": "41d413bc7da196598e091721a2b1d62ab959bc54b38dcb15784a4c791d094842",
+  "train_seconds": 4269.0,
+  "val_seconds": 461.2,
+  "pilot": false,
+  "finished_utc": "2026-12-21T08:20:17+00:00"
+}

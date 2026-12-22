@@ -1,0 +1,118 @@
+{
+  "job": "seed44_cinc2017_clef",
+  "seed": 44,
+  "dataset": "cinc2017",
+  "model": "clef",
+  "pilot": false,
+  "scored_unit": "recording",
+  "test_windows": 4268,
+  "test_units": 1280,
+  "test_subjects": 1280,
+  "test_set_sha256": "461c627859889ce43bad89990277b2981c281eeca91bcc8438d22c3b4c07f79f",
+  "best_sha256": "55387e5a9d19d3e9a3f1e639f84def1e22084a26e033cdb1c2c247ddca5bb645",
+  "probabilities_sha256": "a4f3af10455d0e05424cc00c34238558562957db4cdb5e48cba37cdef10968c0",
+  "best_epoch": 8,
+  "evaluated_utc": "2026-12-19T11:05:47+00:00",
+  "n": 1280,
+  "accuracy": 0.78203125,
+  "macro_f1": 0.7163761970674798,
+  "balanced_accuracy": 0.7599059354390284,
+  "macro_auroc": 0.913495656941534,
+  "macro_auprc": 0.7574580538521565,
+  "weighted_f1": 0.7780239950130353,
+  "labels": [
+    "N",
+    "A",
+    "O",
+    "~"
+  ],
+  "confusion": [
+    [
+      677,
+      4,
+      67,
+      11
+    ],
+    [
+      7,
+      79,
+      26,
+      6
+    ],
+    [
+      108,
+      34,
+      207,
+      12
+    ],
+    [
+      1,
+      0,
+      3,
+      38
+    ]
+  ],
+  "per_class": [
+    {
+      "label": "N",
+      "support": 759,
+      "predicted": 793,
+      "tp": 677,
+      "fp": 116,
+      "fn": 82,
+      "tn": 405,
+      "precision": 0.8537200504413619,
+      "recall": 0.8919631093544137,
+      "specificity": 0.7773512476007678,
+      "f1": 0.8724226804123711,
+      "auroc": 0.9041192193991993,
+      "auprc": 0.9177610615317054
+    },
+    {
+      "label": "A",
+      "support": 118,
+      "predicted": 117,
+      "tp": 79,
+      "fp": 38,
+      "fn": 39,
+      "tn": 1124,
+      "precision": 0.6752136752136753,
+      "recall": 0.6694915254237288,
+      "specificity": 0.9672977624784854,
+      "f1": 0.6723404255319149,
+      "auroc": 0.951916625339129,
+      "auprc": 0.6656848809199833
+    },
+    {
+      "label": "O",
+      "support": 361,
+      "predicted": 303,
+      "tp": 207,
+      "fp": 96,
+      "fn": 154,
+      "tn": 823,
+      "precision": 0.6831683168316832,
+      "recall": 0.5734072022160664,
+      "specificity": 0.8955386289445049,
+      "f1": 0.6234939759036144,
+      "auroc": 0.8123517372550557,
+      "auprc": 0.6749657001103494
+    },
+    {
+      "label": "~",
+      "support": 42,
+      "predicted": 67,
+      "tp": 38,
+      "fp": 29,
+      "fn": 4,
+      "tn": 1209,
+      "precision": 0.5671641791044776,
+      "recall": 0.9047619047619048,
+      "specificity": 0.9765751211631664,
+      "f1": 0.6972477064220184,
+      "auroc": 0.9855950457727518,
+      "auprc": 0.7714205728465876
+    }
+  ],
+  "cinc_f1_nao": 0.7227523606159668
+}

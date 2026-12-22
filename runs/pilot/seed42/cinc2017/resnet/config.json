@@ -1,0 +1,50 @@
+{
+  "job": "seed42_cinc2017_resnet",
+  "seed": 42,
+  "dataset": "cinc2017",
+  "model": "resnet",
+  "task": "cinc",
+  "labels": [
+    "N",
+    "A",
+    "O",
+    "~"
+  ],
+  "channels": 1,
+  "input_hz": 250,
+  "input_shape": [
+    1,
+    2500
+  ],
+  "parameters": 1636868,
+  "pretrained_parameters": 0,
+  "train_windows": 20059,
+  "val_windows": 3002,
+  "train_subjects": 5968,
+  "val_subjects": 886,
+  "train_class_counts": [
+    11781,
+    1788,
+    5971,
+    519
+  ],
+  "class_weights": [
+    0.652429461479187,
+    1.6747149229049683,
+    0.9164338111877441,
+    3.108429193496704
+  ],
+  "batch_size": 256,
+  "max_epochs": 3,
+  "min_epochs": 3,
+  "patience": 3,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": true,
+  "cache_manifest_sha256": "f00f555570ce5568c9115aed6728a34f46b358dd004b6d1c0699add7f6ec82db",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T08:23:42+00:00"
+}

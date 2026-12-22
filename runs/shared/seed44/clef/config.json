@@ -1,0 +1,123 @@
+{
+  "job": "shared_seed44_clef",
+  "seed": 44,
+  "model": "clef",
+  "datasets": [
+    "mitdb",
+    "svdb",
+    "afdb",
+    "ltafdb",
+    "icentia11k",
+    "cinc2017"
+  ],
+  "input_hz": 500,
+  "leads": {
+    "mitdb": 2,
+    "svdb": 2,
+    "afdb": 2,
+    "ltafdb": 2,
+    "icentia11k": 1,
+    "cinc2017": 1
+  },
+  "labels": {
+    "mitdb": [
+      "N",
+      "S",
+      "V"
+    ],
+    "svdb": [
+      "N",
+      "S",
+      "V"
+    ],
+    "afdb": [
+      "non-AF",
+      "AF"
+    ],
+    "ltafdb": [
+      "non-AF",
+      "AF"
+    ],
+    "icentia11k": [
+      "non-AF",
+      "AF"
+    ],
+    "cinc2017": [
+      "N",
+      "A",
+      "O",
+      "~"
+    ]
+  },
+  "parameters": 30665817,
+  "pretrained_parameters": 30656112,
+  "train_windows": {
+    "mitdb": 37216,
+    "svdb": 127446,
+    "afdb": 62242,
+    "ltafdb": 116000,
+    "icentia11k": 112678,
+    "cinc2017": 20059
+  },
+  "val_windows": {
+    "mitdb": 11154,
+    "svdb": 26275,
+    "afdb": 11046,
+    "ltafdb": 105062,
+    "icentia11k": 21366,
+    "cinc2017": 4353
+  },
+  "class_weights": {
+    "mitdb": [
+      0.6046436429023743,
+      5.0,
+      2.0548415184020996
+    ],
+    "svdb": [
+      0.6214160323143005,
+      2.0610132217407227,
+      2.390674352645874
+    ],
+    "afdb": [
+      0.8686320781707764,
+      1.217470645904541
+    ],
+    "ltafdb": [
+      1.0923794507980347,
+      0.9276841878890991
+    ],
+    "icentia11k": [
+      0.7441103458404541,
+      2.270566463470459
+    ],
+    "cinc2017": [
+      0.652429461479187,
+      1.6747149229049683,
+      0.9164338111877441,
+      3.108429193496704
+    ]
+  },
+  "windows_per_dataset_and_step": 64,
+  "batch_size": 384,
+  "steps_per_epoch": 1000,
+  "max_epochs": 30,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 2,
+  "learning_rates": {
+    "new": 0.0003,
+    "pretrained": 1e-05
+  },
+  "pilot": false,
+  "cache_manifest_sha256": {
+    "mitdb": "50f636a34e8d2ef21938ec8ab0616bf6a707df59b3723704c60a2c7e4f912180",
+    "svdb": "9bd40a3dedfaabc35f9d2df1d792948b5c167f8c156dfa06050581a11d4857f8",
+    "afdb": "4f86c616ca99f4df402d947b78641b267fec995d927f2afc9f266972b9fcb636",
+    "ltafdb": "421205153e337bc70c114d356ca40ae802d74d1d7e748aa2b7bb2adaea158d36",
+    "icentia11k": "ee71befbe06435650d6400b610f2cf69cf68800dab41a58bdb109aed0604555c",
+    "cinc2017": "f00f555570ce5568c9115aed6728a34f46b358dd004b6d1c0699add7f6ec82db"
+  },
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-21T17:58:50+00:00"
+}

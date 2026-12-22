@@ -1,0 +1,12 @@
+{
+  "job": "seed43_mitdb_clef",
+  "best_epoch": 7,
+  "best_val_macro_f1": 0.5365287398234069,
+  "epochs_run": 13,
+  "stopped_early": true,
+  "best_sha256": "9994ef760e922d940085c1b9443f1310ad8473a4f5cb73136878c6f5fef08801",
+  "train_seconds": 962.6,
+  "val_seconds": 102.0,
+  "pilot": false,
+  "finished_utc": "2026-12-18T22:38:26+00:00"
+}

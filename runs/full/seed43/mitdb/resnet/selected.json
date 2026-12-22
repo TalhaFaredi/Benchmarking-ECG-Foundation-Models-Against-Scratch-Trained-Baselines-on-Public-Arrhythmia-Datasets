@@ -1,0 +1,12 @@
+{
+  "job": "seed43_mitdb_resnet",
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.6096987439079254,
+  "epochs_run": 12,
+  "stopped_early": true,
+  "best_sha256": "023c2d77f7084cda8b31796fdfc719fec88aa3047c5935c485aaab9571fdd5e6",
+  "train_seconds": 295.1,
+  "val_seconds": 18.9,
+  "pilot": false,
+  "finished_utc": "2026-12-18T13:41:00+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "job": "seed44_svdb_ecgfounder",
+  "best_epoch": 17,
+  "best_val_macro_f1": 0.7575948900075717,
+  "epochs_run": 23,
+  "stopped_early": true,
+  "best_sha256": "874cb3e0ad2dfa076fd3568e5f99d7bcdb8aa33c3bdb03929cc02e4c39d47959",
+  "train_seconds": 6193.3,
+  "val_seconds": 448.4,
+  "pilot": false,
+  "finished_utc": "2026-12-19T06:07:16+00:00"
+}

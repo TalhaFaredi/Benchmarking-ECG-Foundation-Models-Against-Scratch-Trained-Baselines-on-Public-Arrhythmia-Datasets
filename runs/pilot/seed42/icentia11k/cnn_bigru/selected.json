@@ -1,0 +1,12 @@
+{
+  "job": "seed42_icentia11k_cnn_bigru",
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.4714765100671141,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "896de60e3ce3a2677e423e3a0e479285eb922e0603f8541d3d033ba66341059f",
+  "train_seconds": 1.5,
+  "val_seconds": 0.5,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:23:41+00:00"
+}

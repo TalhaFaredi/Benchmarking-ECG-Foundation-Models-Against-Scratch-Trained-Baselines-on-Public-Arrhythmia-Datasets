@@ -1,0 +1,45 @@
+{
+  "job": "seed44_ltafdb_ecgfounder",
+  "seed": 44,
+  "dataset": "ltafdb",
+  "model": "ecgfounder",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 2,
+  "input_hz": 500,
+  "input_shape": [
+    2,
+    5000
+  ],
+  "parameters": 30657074,
+  "pretrained_parameters": 30655024,
+  "train_windows": 116000,
+  "val_windows": 105062,
+  "train_subjects": 58,
+  "val_subjects": 13,
+  "train_class_counts": [
+    48605,
+    67395
+  ],
+  "class_weights": [
+    1.0923794507980347,
+    0.9276841878890991
+  ],
+  "batch_size": 256,
+  "max_epochs": 30,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 2,
+  "learning_rates": {
+    "new": 0.0003,
+    "pretrained": 1e-05
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "421205153e337bc70c114d356ca40ae802d74d1d7e748aa2b7bb2adaea158d36",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-19T06:27:11+00:00"
+}

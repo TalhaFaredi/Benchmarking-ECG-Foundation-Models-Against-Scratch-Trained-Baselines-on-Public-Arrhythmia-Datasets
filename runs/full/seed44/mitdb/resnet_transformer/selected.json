@@ -1,0 +1,12 @@
+{
+  "job": "seed44_mitdb_resnet_transformer",
+  "best_epoch": 10,
+  "best_val_macro_f1": 0.7133635961649935,
+  "epochs_run": 16,
+  "stopped_early": true,
+  "best_sha256": "56db9de62269f74f5ee9f44d6a3cd6926ebb8e612157d45197babf7ec13f077a",
+  "train_seconds": 767.8,
+  "val_seconds": 60.3,
+  "pilot": false,
+  "finished_utc": "2026-12-18T18:25:34+00:00"
+}

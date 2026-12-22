@@ -1,0 +1,47 @@
+{
+  "job": "seed42_svdb_resnet",
+  "seed": 42,
+  "dataset": "svdb",
+  "model": "resnet",
+  "task": "beat",
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "channels": 2,
+  "input_hz": 250,
+  "input_shape": [
+    2,
+    2500
+  ],
+  "parameters": 1637315,
+  "pretrained_parameters": 0,
+  "train_windows": 127446,
+  "val_windows": 4748,
+  "train_subjects": 54,
+  "val_subjects": 2,
+  "train_class_counts": [
+    110012,
+    10001,
+    7433
+  ],
+  "class_weights": [
+    0.6214160323143005,
+    2.0610132217407227,
+    2.390674352645874
+  ],
+  "batch_size": 256,
+  "max_epochs": 3,
+  "min_epochs": 3,
+  "patience": 3,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": true,
+  "cache_manifest_sha256": "9bd40a3dedfaabc35f9d2df1d792948b5c167f8c156dfa06050581a11d4857f8",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T08:21:44+00:00"
+}

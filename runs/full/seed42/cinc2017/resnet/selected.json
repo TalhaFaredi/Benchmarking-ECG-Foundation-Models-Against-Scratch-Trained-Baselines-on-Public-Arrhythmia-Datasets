@@ -1,0 +1,12 @@
+{
+  "job": "seed42_cinc2017_resnet",
+  "best_epoch": 5,
+  "best_val_macro_f1": 0.6991741973306242,
+  "epochs_run": 11,
+  "stopped_early": true,
+  "best_sha256": "7bbe1679c3ba20af033e4cbedf1510125a408ac9aabcaf959626ac316a47cca4",
+  "train_seconds": 134.7,
+  "val_seconds": 6.3,
+  "pilot": false,
+  "finished_utc": "2026-12-18T13:26:41+00:00"
+}

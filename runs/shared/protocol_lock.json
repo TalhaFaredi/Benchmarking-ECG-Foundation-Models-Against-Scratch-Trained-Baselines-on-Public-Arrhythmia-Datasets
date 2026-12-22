@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-12-21T02:24:24+00:00",
+  "code": {
+    "study/__init__.py": "6eb50bb2f242a943ca39494ff5fe3e9af89efb11952780070d34b1752ca44b53",
+    "study/common.py": "96ad8f11640c82b82c3d3c345bc976df9169c22f987b442583e948ad695832da",
+    "study/datasets.py": "18032d05c69cae6ef8e190a4e995ab7a1b18b50432c6c52879ec7a031c8fbc64",
+    "study/evaluate.py": "a89a8e5b0fe25be070744078f961e46e268dde67693e68d27fc66245e9e88318",
+    "study/metrics.py": "745ab40ebd180514af5def6a32a3589055fa20c13307576b8ecca10bb5eba24f",
+    "study/models.py": "fe08fbc00a732b9bbf46b80e335088dc62d08551495831076ccf466638c6ef09",
+    "study/prepare.py": "ff3c74322c5cf81108ae053b4900ccd09fd7b95dd61dc29c599635ce8ac12138",
+    "study/run.py": "53e703d84a790cca62668e77f61169fa37c16f32720cd353fa59743057a107e2",
+    "study/signals.py": "cd312f36553af182972240d7db19d791b3919f12247b8d1977e36486f814a14e",
+    "study/training.py": "8b9bfd70cae745e622610fe68445adc9e8c79186f6411cf667d3b2134d9e2f22",
+    "study/vendor/__init__.py": "64e0753312b1f9aa3df532b4f725e52c3d97b5a100e4a5674bdce30a26f849b2",
+    "study/vendor/cnn_bigru.py": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548",
+    "study/vendor/foundation_net1d.py": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0",
+    "study/vendor/long_transformer.py": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1",
+    "study/vendor/scratch_net1d.py": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6",
+    "study/protocol.json": "3c97d9523f9e832e183ec0a61e81de96aceba48885671a4910142c4d540cc46c",
+    "study/vendor/SOURCES.json": "2083abe81b518f314f2d9f3c67423c30f676cf16d1d8a8bba9dc7ccd29e683f1",
+    "splits.json": "9258357fddcc7c9cd343d089e0f3e68b369323959b0bb17ac36267ddafb3f591",
+    "shared/__init__.py": "f319e731c963a82b417424c4704bd27208f6f05dc20c3b201b63687f449da412",
+    "shared/common.py": "c00d2962ab9a4fac4ec168ed3b40827955631a9374bc5d5078db5c8a0d79f240",
+    "shared/evaluate.py": "4075ecc8b0b067ec84f5279b85e96ed41dc618afc29fc7b45101f38284ee3408",
+    "shared/models.py": "81657f70bd2a7bae7188968b46d59efcd32d7f5ca49c45c518276dc98c362882",
+    "shared/protocol.json": "8b3a7e5ab773e875adb403cd715d0421a73b4520129917720118cb3582446260",
+    "shared/run.py": "727fd6bcbfcb6a4eee598d7d529c3e82f8c73e1b398a960663e993b5c23b57bf",
+    "shared/training.py": "15a742b9ca8464782216099ef3d5efbc7b592503f19c6def00940d8e7c29e862"
+  },
+  "data": {
+    "cache/mitdb/manifest.json": "50f636a34e8d2ef21938ec8ab0616bf6a707df59b3723704c60a2c7e4f912180",
+    "cache/svdb/manifest.json": "9bd40a3dedfaabc35f9d2df1d792948b5c167f8c156dfa06050581a11d4857f8",
+    "cache/afdb/manifest.json": "4f86c616ca99f4df402d947b78641b267fec995d927f2afc9f266972b9fcb636",
+    "cache/ltafdb/manifest.json": "421205153e337bc70c114d356ca40ae802d74d1d7e748aa2b7bb2adaea158d36",
+    "cache/icentia11k/manifest.json": "ee71befbe06435650d6400b610f2cf69cf68800dab41a58bdb109aed0604555c",
+    "cache/cinc2017/manifest.json": "f00f555570ce5568c9115aed6728a34f46b358dd004b6d1c0699add7f6ec82db",
+    "pretrained/1_lead_ECGFounder.pth": "f863a38897fb49a27fec7e44008ea3c7bdbd29c77fa4a02ecbb8c56df4f37603",
+    "pretrained/clef_medium.ckpt": "51aa5ca6a0d98393ee6ce5acbb24e2c376d79fa8747892ecaf6a0fef61a01917"
+  },
+  "protocol": {
+    "study": "Shared models: one model per architecture trained on all six datasets together, each dataset on its native leads",
+    "version": 1,
+    "inherits": "Everything not listed here (windows, labels, splits, preprocessing, optimizer, learning rates, loss weights, augmentation, early stopping, decision rule, bootstrap) is taken unchanged from study/protocol.json.",
+    "input_layers": "One first convolution for one-lead datasets and one for two-lead datasets. All later layers are shared by all datasets.",
+    "output_layers": "One linear layer per task: beat (MITDB, SVDB), af (AFDB, LTAFDB, Icentia11k), cinc (CinC 2017).",
+    "windows_per_dataset_and_step": 64,
+    "steps_per_epoch": 1000,
+    "max_epochs": 30,
+    "batch_rule": "Every step uses 64 training windows of each of the six datasets (384 in total), so that a large dataset cannot dominate. The windows of a dataset are used in a random order without replacement; when all have been used, a new random order starts.",
+    "loss_rule": "Class-weighted cross-entropy per dataset (same class weights as the separate models), then the unweighted mean over the six datasets.",
+    "selection_metric": "Unweighted mean of the six validation macro-F1 scores. One epoch, and so one set of weights, is selected for all datasets.",
+    "pilot": {
+      "seed": 42,
+      "epochs": 3,
+      "steps_per_epoch": 8
+    },
+    "workers": 2
+  },
+  "environment": {
+    "python": "3.14.11",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "gpu": "NVIDIA RTX A6000",
+    "gpu_memory_gib": 48.0,
+    "gpu_driver": "596.71",
+    "cpu": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+    "logical_cpus": 36,
+    "ram_gib": 63.7,
+    "os": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "sklearn": "1.10.0",
+      "wfdb": "6.3.0",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2"
+    },
+    "cublas_workspace_config": ":4096:8"
+  }
+}

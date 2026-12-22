@@ -1,0 +1,12 @@
+{
+  "job": "seed42_icentia11k_resnet_transformer",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.4930602677194498,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "297bfec8816638b901e94d7c96056b19d45201bac21e1605e92483cf77ad9c43",
+  "train_seconds": 6.6,
+  "val_seconds": 2.8,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:23:37+00:00"
+}

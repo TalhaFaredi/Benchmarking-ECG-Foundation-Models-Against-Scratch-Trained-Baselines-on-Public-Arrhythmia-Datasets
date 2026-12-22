@@ -1,0 +1,12 @@
+{
+  "job": "seed44_cinc2017_resnet_transformer",
+  "best_epoch": 16,
+  "best_val_macro_f1": 0.7248505184764986,
+  "epochs_run": 22,
+  "stopped_early": true,
+  "best_sha256": "cae61dd68a032634ff9cd777a8a2458f22ce2ee2d21fa9386859ddb2b44bf5b6",
+  "train_seconds": 566.5,
+  "val_seconds": 32.0,
+  "pilot": false,
+  "finished_utc": "2026-12-18T22:17:09+00:00"
+}

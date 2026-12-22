@@ -1,0 +1,92 @@
+{
+  "job": "shared_seed43_ecgfounder",
+  "seed": 43,
+  "dataset": "mitdb",
+  "model": "ecgfounder",
+  "pilot": false,
+  "scored_unit": "window",
+  "test_windows": 49039,
+  "test_units": 49039,
+  "test_subjects": 22,
+  "test_set_sha256": "a8b720cc4aebd89bca1c4e608bb50e4589c05e26103fffc316bf88c9f76682a2",
+  "best_sha256": "c209c5d91bbe581539ab36c8eac90e1e32dd5775515590584dc4f5fc860ce415",
+  "probabilities_sha256": "aabc479788b190073d9b3f4214e894df95dbb13d43c0bd23d0b6e360ba739057",
+  "best_epoch": 11,
+  "evaluated_utc": "2026-12-21T14:52:05+00:00",
+  "n": 49039,
+  "accuracy": 0.95103896898387,
+  "macro_f1": 0.7776544905856454,
+  "balanced_accuracy": 0.7698889602266746,
+  "macro_auroc": 0.9765420172037197,
+  "macro_auprc": 0.794916317060069,
+  "weighted_f1": 0.9501218650749165,
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "confusion": [
+    [
+      42963,
+      852,
+      190
+    ],
+    [
+      935,
+      795,
+      101
+    ],
+    [
+      308,
+      15,
+      2880
+    ]
+  ],
+  "per_class": [
+    {
+      "label": "N",
+      "support": 44005,
+      "predicted": 44206,
+      "tp": 42963,
+      "fp": 1243,
+      "fn": 1042,
+      "tn": 3791,
+      "precision": 0.9718816450255622,
+      "recall": 0.9763208726281104,
+      "specificity": 0.7530790623758442,
+      "f1": 0.974096201154051,
+      "auroc": 0.9769912735654115,
+      "auprc": 0.9972233987618457
+    },
+    {
+      "label": "S",
+      "support": 1831,
+      "predicted": 1662,
+      "tp": 795,
+      "fp": 867,
+      "fn": 1036,
+      "tn": 46341,
+      "precision": 0.47833935018050544,
+      "recall": 0.4341889677771709,
+      "specificity": 0.9816344687341129,
+      "f1": 0.45519610649871173,
+      "auroc": 0.9568085209617898,
+      "auprc": 0.4248792140094928
+    },
+    {
+      "label": "V",
+      "support": 3203,
+      "predicted": 3171,
+      "tp": 2880,
+      "fp": 291,
+      "fn": 323,
+      "tn": 45545,
+      "precision": 0.9082308420056765,
+      "recall": 0.8991570402747424,
+      "specificity": 0.9936512784710708,
+      "f1": 0.9036711641041733,
+      "auroc": 0.9958262570839577,
+      "auprc": 0.9626463384088686
+    }
+  ]
+}

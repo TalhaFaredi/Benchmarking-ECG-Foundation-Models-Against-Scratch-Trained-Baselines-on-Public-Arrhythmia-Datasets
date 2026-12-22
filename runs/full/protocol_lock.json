@@ -1,0 +1,204 @@
+{
+  "created_utc": "2026-12-18T08:27:35+00:00",
+  "code": {
+    "study/__init__.py": "6eb50bb2f242a943ca39494ff5fe3e9af89efb11952780070d34b1752ca44b53",
+    "study/common.py": "96ad8f11640c82b82c3d3c345bc976df9169c22f987b442583e948ad695832da",
+    "study/datasets.py": "18032d05c69cae6ef8e190a4e995ab7a1b18b50432c6c52879ec7a031c8fbc64",
+    "study/evaluate.py": "a89a8e5b0fe25be070744078f961e46e268dde67693e68d27fc66245e9e88318",
+    "study/metrics.py": "745ab40ebd180514af5def6a32a3589055fa20c13307576b8ecca10bb5eba24f",
+    "study/models.py": "fe08fbc00a732b9bbf46b80e335088dc62d08551495831076ccf466638c6ef09",
+    "study/prepare.py": "ff3c74322c5cf81108ae053b4900ccd09fd7b95dd61dc29c599635ce8ac12138",
+    "study/run.py": "53e703d84a790cca62668e77f61169fa37c16f32720cd353fa59743057a107e2",
+    "study/signals.py": "cd312f36553af182972240d7db19d791b3919f12247b8d1977e36486f814a14e",
+    "study/training.py": "8b9bfd70cae745e622610fe68445adc9e8c79186f6411cf667d3b2134d9e2f22",
+    "study/vendor/__init__.py": "64e0753312b1f9aa3df532b4f725e52c3d97b5a100e4a5674bdce30a26f849b2",
+    "study/vendor/cnn_bigru.py": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548",
+    "study/vendor/foundation_net1d.py": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0",
+    "study/vendor/long_transformer.py": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1",
+    "study/vendor/scratch_net1d.py": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6",
+    "study/protocol.json": "3c97d9523f9e832e183ec0a61e81de96aceba48885671a4910142c4d540cc46c",
+    "study/vendor/SOURCES.json": "2083abe81b518f314f2d9f3c67423c30f676cf16d1d8a8bba9dc7ccd29e683f1",
+    "splits.json": "9258357fddcc7c9cd343d089e0f3e68b369323959b0bb17ac36267ddafb3f591"
+  },
+  "data": {
+    "cache/mitdb/manifest.json": "50f636a34e8d2ef21938ec8ab0616bf6a707df59b3723704c60a2c7e4f912180",
+    "cache/svdb/manifest.json": "9bd40a3dedfaabc35f9d2df1d792948b5c167f8c156dfa06050581a11d4857f8",
+    "cache/afdb/manifest.json": "4f86c616ca99f4df402d947b78641b267fec995d927f2afc9f266972b9fcb636",
+    "cache/ltafdb/manifest.json": "421205153e337bc70c114d356ca40ae802d74d1d7e748aa2b7bb2adaea158d36",
+    "cache/icentia11k/manifest.json": "ee71befbe06435650d6400b610f2cf69cf68800dab41a58bdb109aed0604555c",
+    "cache/cinc2017/manifest.json": "f00f555570ce5568c9115aed6728a34f46b358dd004b6d1c0699add7f6ec82db",
+    "pretrained/1_lead_ECGFounder.pth": "f863a38897fb49a27fec7e44008ea3c7bdbd29c77fa4a02ecbb8c56df4f37603",
+    "pretrained/clef_medium.ckpt": "51aa5ca6a0d98393ee6ce5acbb24e2c376d79fa8747892ecaf6a0fef61a01917"
+  },
+  "protocol": {
+    "study": "Native-lead comparison of five ECG classifiers on six public PhysioNet datasets (10-second windows)",
+    "version": 1,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "datasets": [
+      "mitdb",
+      "svdb",
+      "afdb",
+      "ltafdb",
+      "icentia11k",
+      "cinc2017"
+    ],
+    "models": [
+      "resnet",
+      "resnet_transformer",
+      "cnn_bigru",
+      "ecgfounder",
+      "clef"
+    ],
+    "window_seconds": 10,
+    "model_input_hz": {
+      "resnet": 250,
+      "resnet_transformer": 250,
+      "cnn_bigru": 250,
+      "ecgfounder": 500,
+      "clef": 500
+    },
+    "preprocessing": {
+      "description": "Identical for every model. Band-pass the whole record at its native rate, cut the target window with a guard on both sides, resample the guarded segment to 250 Hz and to 500 Hz, drop the guard, z-score every channel of every window.",
+      "bandpass_hz": [
+        0.67,
+        40.0
+      ],
+      "bandpass_order": 4,
+      "guard_seconds": 2,
+      "flat_channel_std_mv": 0.001,
+      "storage_dtype": "float16"
+    },
+    "labels": {
+      "beat": [
+        "N",
+        "S",
+        "V"
+      ],
+      "af": [
+        "non-AF",
+        "AF"
+      ],
+      "cinc": [
+        "N",
+        "A",
+        "O",
+        "~"
+      ]
+    },
+    "aami_beat_groups": {
+      "N": [
+        "N",
+        "L",
+        "R",
+        "e",
+        "j"
+      ],
+      "S": [
+        "A",
+        "a",
+        "J",
+        "S"
+      ],
+      "V": [
+        "V",
+        "E"
+      ]
+    },
+    "af_window_rule": {
+      "description": "A 10 s window is AF when at least half of it lies inside an annotated (AFIB episode. Windows with less than half of their duration inside any annotated rhythm episode have an unknown rhythm and are excluded.",
+      "min_af_fraction": 0.5,
+      "min_annotated_fraction": 0.5
+    },
+    "cinc2017_reference": "REFERENCE-v3.csv",
+    "training_window_cap_per_subject": {
+      "description": "Training split only, class-stratified random sample with a fixed seed. Validation and test splits are never capped.",
+      "ltafdb": 2000
+    },
+    "training": {
+      "batch_size": 256,
+      "eval_batch_size": 1024,
+      "max_epochs": 30,
+      "max_epochs_min_steps": 6000,
+      "max_epochs_rule": "A fit ends after at most max(max_epochs, ceil(max_epochs_min_steps / training steps per epoch)) epochs, so that the small training sets can take as many optimizer steps as they need: MITDB 42, CinC 2017 77, every other dataset 30 epochs. Early stopping usually ends a fit before that.",
+      "min_epochs": 5,
+      "early_stopping_patience": 6,
+      "optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0.0001,
+      "lr_new_parameters": 0.0003,
+      "lr_pretrained_parameters": 1e-05,
+      "pretrained_head_warmup_epochs": 2,
+      "lr_scheduler": {
+        "type": "ReduceLROnPlateau",
+        "mode": "max",
+        "factor": 0.5,
+        "patience": 2,
+        "min_lr": 1e-07
+      },
+      "gradient_clip_norm": 1.0,
+      "class_weight_power": 0.5,
+      "class_weight_clip": [
+        0.5,
+        5.0
+      ],
+      "augmentation": {
+        "amplitude_scale": [
+          0.9,
+          1.1
+        ],
+        "gaussian_noise_std": 0.01
+      },
+      "precision": "bfloat16 autocast, float32 weights",
+      "selection_metric": "validation macro-F1 with argmax decisions (recording-level for cinc2017)",
+      "deterministic": true
+    },
+    "evaluation": {
+      "decision_rule": "argmax of the softmax probabilities, no threshold tuning",
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261218,
+      "bootstrap_unit": "subject (patient or recording)",
+      "confidence_level": 0.95
+    },
+    "pilot": {
+      "description": "Short end-to-end check of every dataset x model on real data before the locked run. No pilot number is a result.",
+      "seed": 42,
+      "epochs": 3,
+      "steps_per_epoch": 8,
+      "pretrained_head_warmup_epochs": 1,
+      "max_eval_windows": 3000,
+      "benchmark_steps": 25,
+      "benchmark_warmup_steps": 5
+    },
+    "workers": 2
+  },
+  "environment": {
+    "python": "3.14.11",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "gpu": "NVIDIA RTX A6000",
+    "gpu_memory_gib": 48.0,
+    "gpu_driver": "596.71",
+    "cpu": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+    "logical_cpus": 36,
+    "ram_gib": 63.7,
+    "os": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "sklearn": "1.10.0",
+      "wfdb": "6.3.0",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2"
+    },
+    "cublas_workspace_config": ":4096:8"
+  }
+}

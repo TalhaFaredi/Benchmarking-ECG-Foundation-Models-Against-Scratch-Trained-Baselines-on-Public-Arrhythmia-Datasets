@@ -1,0 +1,144 @@
+{
+  "utc": "2026-12-18T08:26:22+00:00",
+  "environment": {
+    "python": "3.14.11",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "gpu": "NVIDIA RTX A6000",
+    "gpu_memory_gib": 48.0,
+    "gpu_driver": "596.71",
+    "cpu": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+    "logical_cpus": 36,
+    "ram_gib": 63.7,
+    "os": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "sklearn": "1.10.0",
+      "wfdb": "6.3.0",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2"
+    },
+    "cublas_workspace_config": ":4096:8"
+  },
+  "speeds": {
+    "resnet/1ch": {
+      "model": "resnet",
+      "channels": 1,
+      "train_windows_per_s": 4034,
+      "infer_windows_per_s": 20874,
+      "train_peak_gib": 1.51
+    },
+    "resnet/2ch": {
+      "model": "resnet",
+      "channels": 2,
+      "train_windows_per_s": 4204,
+      "infer_windows_per_s": 21433,
+      "train_peak_gib": 1.51
+    },
+    "resnet_transformer/1ch": {
+      "model": "resnet_transformer",
+      "channels": 1,
+      "train_windows_per_s": 2306,
+      "infer_windows_per_s": 8831,
+      "train_peak_gib": 3.59
+    },
+    "resnet_transformer/2ch": {
+      "model": "resnet_transformer",
+      "channels": 2,
+      "train_windows_per_s": 2310,
+      "infer_windows_per_s": 8927,
+      "train_peak_gib": 3.6
+    },
+    "cnn_bigru/1ch": {
+      "model": "cnn_bigru",
+      "channels": 1,
+      "train_windows_per_s": 9614,
+      "infer_windows_per_s": 36210,
+      "train_peak_gib": 1.82
+    },
+    "cnn_bigru/2ch": {
+      "model": "cnn_bigru",
+      "channels": 2,
+      "train_windows_per_s": 9607,
+      "infer_windows_per_s": 35538,
+      "train_peak_gib": 1.82
+    },
+    "ecgfounder/1ch": {
+      "model": "ecgfounder",
+      "channels": 1,
+      "train_windows_per_s": 1345,
+      "infer_windows_per_s": 4020,
+      "train_peak_gib": 6.96
+    },
+    "ecgfounder/2ch": {
+      "model": "ecgfounder",
+      "channels": 2,
+      "train_windows_per_s": 1348,
+      "infer_windows_per_s": 4060,
+      "train_peak_gib": 6.96
+    },
+    "clef/1ch": {
+      "model": "clef",
+      "channels": 1,
+      "train_windows_per_s": 1342,
+      "infer_windows_per_s": 4015,
+      "train_peak_gib": 6.96
+    },
+    "clef/2ch": {
+      "model": "clef",
+      "channels": 2,
+      "train_windows_per_s": 1346,
+      "infer_windows_per_s": 4054,
+      "train_peak_gib": 6.96
+    }
+  },
+  "estimate": {
+    "minutes_per_epoch": {
+      "mitdb/resnet": 0.16,
+      "mitdb/resnet_transformer": 0.29,
+      "mitdb/cnn_bigru": 0.07,
+      "mitdb/ecgfounder": 0.51,
+      "mitdb/clef": 0.51,
+      "svdb/resnet": 0.53,
+      "svdb/resnet_transformer": 0.97,
+      "svdb/cnn_bigru": 0.23,
+      "svdb/ecgfounder": 1.68,
+      "svdb/clef": 1.69,
+      "afdb/resnet": 0.26,
+      "afdb/resnet_transformer": 0.47,
+      "afdb/cnn_bigru": 0.11,
+      "afdb/ecgfounder": 0.81,
+      "afdb/clef": 0.82,
+      "ltafdb/resnet": 0.54,
+      "ltafdb/resnet_transformer": 1.03,
+      "ltafdb/cnn_bigru": 0.25,
+      "ltafdb/ecgfounder": 1.87,
+      "ltafdb/clef": 1.87,
+      "icentia11k/resnet": 0.48,
+      "icentia11k/resnet_transformer": 0.85,
+      "icentia11k/cnn_bigru": 0.21,
+      "icentia11k/ecgfounder": 1.48,
+      "icentia11k/clef": 1.49,
+      "cinc2017/resnet": 0.09,
+      "cinc2017/resnet_transformer": 0.15,
+      "cinc2017/cnn_bigru": 0.04,
+      "cinc2017/ecgfounder": 0.27,
+      "cinc2017/clef": 0.27
+    },
+    "max_epochs": {
+      "mitdb": 42,
+      "svdb": 30,
+      "afdb": 30,
+      "ltafdb": 30,
+      "icentia11k": 30,
+      "cinc2017": 77
+    },
+    "seeds": 3,
+    "total_hours_if_never_stopped_early": 32.8,
+    "foundation_model_hours": 21.7,
+    "small_model_hours": 11.0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "job": "seed43_ltafdb_cnn_bigru",
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.9735020330164003,
+  "epochs_run": 12,
+  "stopped_early": true,
+  "best_sha256": "19202027f2889d3065eaf725a8d6958a3520fd126fb7d7c2193602361981e726",
+  "train_seconds": 444.1,
+  "val_seconds": 104.8,
+  "pilot": false,
+  "finished_utc": "2026-12-18T16:17:47+00:00"
+}

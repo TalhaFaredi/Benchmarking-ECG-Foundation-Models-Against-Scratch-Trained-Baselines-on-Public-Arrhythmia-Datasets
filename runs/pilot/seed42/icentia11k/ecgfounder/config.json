@@ -1,0 +1,45 @@
+{
+  "job": "seed42_icentia11k_ecgfounder",
+  "seed": 42,
+  "dataset": "icentia11k",
+  "model": "ecgfounder",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 1,
+  "input_hz": 500,
+  "input_shape": [
+    1,
+    5000
+  ],
+  "parameters": 30656050,
+  "pretrained_parameters": 30654000,
+  "train_windows": 112678,
+  "val_windows": 3150,
+  "train_subjects": 353,
+  "val_subjects": 11,
+  "train_class_counts": [
+    101750,
+    10928
+  ],
+  "class_weights": [
+    0.7441103458404541,
+    2.270566463470459
+  ],
+  "batch_size": 256,
+  "max_epochs": 3,
+  "min_epochs": 3,
+  "patience": 3,
+  "head_warmup_epochs": 1,
+  "learning_rates": {
+    "new": 0.0003,
+    "pretrained": 1e-05
+  },
+  "pilot": true,
+  "cache_manifest_sha256": "ee71befbe06435650d6400b610f2cf69cf68800dab41a58bdb109aed0604555c",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T08:24:22+00:00"
+}

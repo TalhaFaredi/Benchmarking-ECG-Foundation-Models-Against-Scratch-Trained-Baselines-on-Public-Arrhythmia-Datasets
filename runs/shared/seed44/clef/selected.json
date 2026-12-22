@@ -1,0 +1,20 @@
+{
+  "job": "shared_seed44_clef",
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.8275882875975359,
+  "best_val_macro_f1_per_dataset": {
+    "mitdb": 0.7420749441216192,
+    "svdb": 0.6493837956165421,
+    "afdb": 0.9884880532292937,
+    "ltafdb": 0.9301480907496613,
+    "icentia11k": 0.9648535352985275,
+    "cinc2017": 0.6905813065695717
+  },
+  "epochs_run": 18,
+  "stopped_early": true,
+  "best_sha256": "5cd06d7144b3eeaf2f9cbbf6d8ff598f92be2a530f7413508fac535b9507485a",
+  "train_seconds": 6313.0,
+  "val_seconds": 1072.2,
+  "pilot": false,
+  "finished_utc": "2026-12-21T20:02:50+00:00"
+}

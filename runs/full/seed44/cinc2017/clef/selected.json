@@ -1,0 +1,12 @@
+{
+  "job": "seed44_cinc2017_clef",
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.6540657873029405,
+  "epochs_run": 14,
+  "stopped_early": true,
+  "best_sha256": "55387e5a9d19d3e9a3f1e639f84def1e22084a26e033cdb1c2c247ddca5bb645",
+  "train_seconds": 571.4,
+  "val_seconds": 44.8,
+  "pilot": false,
+  "finished_utc": "2026-12-19T11:05:43+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "job": "seed43_afdb_clef",
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.8976240682556167,
+  "epochs_run": 8,
+  "stopped_early": true,
+  "best_sha256": "af69d2fd5cc63144f6b9fc4f9e0cccd9b14a1194e5f0cba79fc2b8152fa19d13",
+  "train_seconds": 932.9,
+  "val_seconds": 65.6,
+  "pilot": false,
+  "finished_utc": "2026-12-19T00:32:20+00:00"
+}

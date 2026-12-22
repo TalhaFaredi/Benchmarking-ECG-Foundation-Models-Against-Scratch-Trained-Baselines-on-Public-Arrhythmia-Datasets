@@ -1,0 +1,12 @@
+{
+  "job": "seed44_ltafdb_clef",
+  "best_epoch": 30,
+  "best_val_macro_f1": 0.9039055888248214,
+  "epochs_run": 30,
+  "stopped_early": false,
+  "best_sha256": "7721d7b2ed5dd45dabcf5022e81f99d08e785ffc2f178900738148d8aa70fe5b",
+  "train_seconds": 7329.9,
+  "val_seconds": 2316.9,
+  "pilot": false,
+  "finished_utc": "2026-12-19T09:16:12+00:00"
+}

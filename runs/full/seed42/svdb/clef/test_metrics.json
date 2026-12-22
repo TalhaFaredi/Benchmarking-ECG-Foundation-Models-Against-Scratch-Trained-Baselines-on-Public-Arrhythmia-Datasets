@@ -1,0 +1,92 @@
+{
+  "job": "seed42_svdb_clef",
+  "seed": 42,
+  "dataset": "svdb",
+  "model": "clef",
+  "pilot": false,
+  "scored_unit": "window",
+  "test_windows": 29746,
+  "test_units": 29746,
+  "test_subjects": 12,
+  "test_set_sha256": "c7da980a11a50f84a731f6c0f5a09be6b1685ab9335759b7211f77b59282aea9",
+  "best_sha256": "c6135aa4829bfcf6c331b4c3284e6a7718d038c7ce4cc387267790be30984231",
+  "probabilities_sha256": "a067b6c0731a4ab10c322314afa9502ab4220ae679625b62cc0a8dcc78124a33",
+  "best_epoch": 23,
+  "evaluated_utc": "2026-12-18T12:51:48+00:00",
+  "n": 29746,
+  "accuracy": 0.8057217777180125,
+  "macro_f1": 0.5423419586531034,
+  "balanced_accuracy": 0.7007220017641992,
+  "macro_auroc": 0.8969002172049964,
+  "macro_auprc": 0.6144269105685266,
+  "weighted_f1": 0.8439805216062944,
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "confusion": [
+    [
+      22225,
+      2968,
+      1812
+    ],
+    [
+      430,
+      879,
+      177
+    ],
+    [
+      125,
+      267,
+      863
+    ]
+  ],
+  "per_class": [
+    {
+      "label": "N",
+      "support": 27005,
+      "predicted": 22780,
+      "tp": 22225,
+      "fp": 555,
+      "fn": 4780,
+      "tn": 2186,
+      "precision": 0.9756365232660228,
+      "recall": 0.8229957415293464,
+      "specificity": 0.7975191535935789,
+      "f1": 0.892839208596967,
+      "auroc": 0.9017871215898308,
+      "auprc": 0.9879125579021195
+    },
+    {
+      "label": "S",
+      "support": 1486,
+      "predicted": 4114,
+      "tp": 879,
+      "fp": 3235,
+      "fn": 607,
+      "tn": 25025,
+      "precision": 0.21366067087992222,
+      "recall": 0.5915208613728129,
+      "specificity": 0.8855272469922152,
+      "f1": 0.31392857142857145,
+      "auroc": 0.85472068153914,
+      "auprc": 0.32160281258723
+    },
+    {
+      "label": "V",
+      "support": 1255,
+      "predicted": 2852,
+      "tp": 863,
+      "fp": 1989,
+      "fn": 392,
+      "tn": 26502,
+      "precision": 0.3025946704067321,
+      "recall": 0.6876494023904383,
+      "specificity": 0.9301884805728124,
+      "f1": 0.4202580959337716,
+      "auroc": 0.934192848486018,
+      "auprc": 0.5337653612162303
+    }
+  ]
+}

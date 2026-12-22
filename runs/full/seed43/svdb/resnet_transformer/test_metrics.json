@@ -1,0 +1,92 @@
+{
+  "job": "seed43_svdb_resnet_transformer",
+  "seed": 43,
+  "dataset": "svdb",
+  "model": "resnet_transformer",
+  "pilot": false,
+  "scored_unit": "window",
+  "test_windows": 29746,
+  "test_units": 29746,
+  "test_subjects": 12,
+  "test_set_sha256": "c7da980a11a50f84a731f6c0f5a09be6b1685ab9335759b7211f77b59282aea9",
+  "best_sha256": "54382b7bd6aa952ab6e05579d941096f2ba9188e623c3dd4705a27ded8bf5834",
+  "probabilities_sha256": "23261c3c6b9c7895b906dc1b7e1fe952b892783cf9bfea2a6fe9d271e9364097",
+  "best_epoch": 3,
+  "evaluated_utc": "2026-12-18T14:33:36+00:00",
+  "n": 29746,
+  "accuracy": 0.8953808915484435,
+  "macro_f1": 0.7333598276574932,
+  "balanced_accuracy": 0.8196908250211715,
+  "macro_auroc": 0.9646990059942874,
+  "macro_auprc": 0.8207003021584596,
+  "weighted_f1": 0.9146801488651581,
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "confusion": [
+    [
+      24518,
+      2461,
+      26
+    ],
+    [
+      240,
+      1089,
+      157
+    ],
+    [
+      93,
+      135,
+      1027
+    ]
+  ],
+  "per_class": [
+    {
+      "label": "N",
+      "support": 27005,
+      "predicted": 24851,
+      "tp": 24518,
+      "fp": 333,
+      "fn": 2487,
+      "tn": 2408,
+      "precision": 0.9866001368154199,
+      "recall": 0.9079059433438252,
+      "specificity": 0.8785114921561474,
+      "f1": 0.9456186362233878,
+      "auroc": 0.9717114488439414,
+      "auprc": 0.9966879246625996
+    },
+    {
+      "label": "S",
+      "support": 1486,
+      "predicted": 3685,
+      "tp": 1089,
+      "fp": 2596,
+      "fn": 397,
+      "tn": 25664,
+      "precision": 0.2955223880597015,
+      "recall": 0.7328398384925976,
+      "specificity": 0.908138711960368,
+      "f1": 0.4211951266679559,
+      "auroc": 0.9480061012955073,
+      "auprc": 0.5817313918246476
+    },
+    {
+      "label": "V",
+      "support": 1255,
+      "predicted": 1210,
+      "tp": 1027,
+      "fp": 183,
+      "fn": 228,
+      "tn": 28308,
+      "precision": 0.8487603305785124,
+      "recall": 0.8183266932270916,
+      "specificity": 0.9935769190270611,
+      "f1": 0.8332657200811359,
+      "auroc": 0.9743794678434134,
+      "auprc": 0.8836815899881316
+    }
+  ]
+}

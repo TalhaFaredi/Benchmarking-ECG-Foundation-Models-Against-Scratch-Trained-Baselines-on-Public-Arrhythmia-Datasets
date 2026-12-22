@@ -1,0 +1,12 @@
+{
+  "job": "seed42_svdb_clef",
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.32583180790352106,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "4c8efa220d7f0b4626ff015f71fd031702d06619f84a7216e865c9e253f4df34",
+  "train_seconds": 8.8,
+  "val_seconds": 9.2,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:22:40+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "job": "seed43_icentia11k_ecgfounder",
+  "best_epoch": 11,
+  "best_val_macro_f1": 0.9913137734684077,
+  "epochs_run": 17,
+  "stopped_early": true,
+  "best_sha256": "b6708304e982a944378b2bce17c0e93931fbc2c2c78a54138bb5753bd9f2c7df",
+  "train_seconds": 3979.1,
+  "val_seconds": 272.1,
+  "pilot": false,
+  "finished_utc": "2026-12-19T02:48:59+00:00"
+}

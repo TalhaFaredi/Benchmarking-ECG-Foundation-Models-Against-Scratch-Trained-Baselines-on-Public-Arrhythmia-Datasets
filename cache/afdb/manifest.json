@@ -1,0 +1,197 @@
+{
+  "dataset": "afdb",
+  "title": "MIT-BIH Atrial Fibrillation Database",
+  "physionet": "afdb/1.0.0",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 2,
+  "native_hz": 250,
+  "leads": "two Holter leads (ECG1, ECG2)",
+  "subject_unit": "patient (one record each)",
+  "split_rule": "Random 70/15/15 by record, seed 42",
+  "notes": [
+    "Records 00735 and 03665 have no signal files on PhysioNet and are not used."
+  ],
+  "split_corrections": {},
+  "subjects": {
+    "train": [
+      "04015",
+      "04043",
+      "04048",
+      "04126",
+      "04746",
+      "04908",
+      "04936",
+      "05091",
+      "05121",
+      "05261",
+      "06453",
+      "06995",
+      "07162",
+      "07859",
+      "08378",
+      "08405",
+      "08434"
+    ],
+    "val": [
+      "07879",
+      "07910",
+      "08455"
+    ],
+    "test": [
+      "06426",
+      "08215",
+      "08219"
+    ]
+  },
+  "counts": [
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "non-AF",
+      "windows": 41246,
+      "subjects": 15,
+      "records": 15,
+      "scored_units": 41246
+    },
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "AF",
+      "windows": 20996,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 20996
+    },
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 62242,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 62242
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "non-AF",
+      "windows": 5693,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 5693
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "AF",
+      "windows": 5353,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 5353
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 11046,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 11046
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "non-AF",
+      "windows": 3771,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 3771
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "AF",
+      "windows": 7275,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 7275
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 11046,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 11046
+    }
+  ],
+  "candidate_windows_before_training_cap": {
+    "test/AF": 7275,
+    "test/non-AF": 3771,
+    "train/AF": 20996,
+    "train/non-AF": 41246,
+    "val/AF": 5353,
+    "val/non-AF": 5693
+  },
+  "training_cap_per_subject": null,
+  "excluded": {},
+  "windows_with_a_zeroed_channel": 0,
+  "preprocessing": {
+    "description": "Identical for every model. Band-pass the whole record at its native rate, cut the target window with a guard on both sides, resample the guarded segment to 250 Hz and to 500 Hz, drop the guard, z-score every channel of every window.",
+    "bandpass_hz": [
+      0.67,
+      40.0
+    ],
+    "bandpass_order": 4,
+    "guard_seconds": 2,
+    "flat_channel_std_mv": 0.001,
+    "storage_dtype": "float16"
+  },
+  "window_seconds": 10,
+  "rates": [
+    250,
+    500
+  ],
+  "shapes": {
+    "x250.npy": [
+      84334,
+      2,
+      2500
+    ],
+    "x500.npy": [
+      84334,
+      2,
+      5000
+    ]
+  },
+  "files": {
+    "windows.csv": "0e8015b5831d298b89c2a662a0aeeabae880f6a6575483d8ffba1940af457923",
+    "records.csv": "860c542af999578d479034c93b93b43c97f95e28f750ab190e4f1a1f711ab359",
+    "excluded.csv": "d1e879612dc7246632b3c2fa96973810ba5d78741321a9a5d61e2e28f9c7ca6b",
+    "x250.npy": "3e96f1bf1dd30a650f9258830b28a727b825f4a4d5aeda09cb5ef442b6bb00a4",
+    "x500.npy": "fb3cdc2c5b0e26a2896f421634b1f2f1bc8cb8378dbfd1b26db34c8915460225"
+  },
+  "code": {
+    "study/__init__.py": "6eb50bb2f242a943ca39494ff5fe3e9af89efb11952780070d34b1752ca44b53",
+    "study/common.py": "c29bcf8fe0d1b0dc0cc5885292a669e8ad3e9978525dcc1d15d9f96180104cf3",
+    "study/datasets.py": "18032d05c69cae6ef8e190a4e995ab7a1b18b50432c6c52879ec7a031c8fbc64",
+    "study/models.py": "fe08fbc00a732b9bbf46b80e335088dc62d08551495831076ccf466638c6ef09",
+    "study/prepare.py": "ff3c74322c5cf81108ae053b4900ccd09fd7b95dd61dc29c599635ce8ac12138",
+    "study/signals.py": "cd312f36553af182972240d7db19d791b3919f12247b8d1977e36486f814a14e",
+    "study/vendor/__init__.py": "64e0753312b1f9aa3df532b4f725e52c3d97b5a100e4a5674bdce30a26f849b2",
+    "study/vendor/cnn_bigru.py": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548",
+    "study/vendor/foundation_net1d.py": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0",
+    "study/vendor/long_transformer.py": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1",
+    "study/vendor/scratch_net1d.py": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6",
+    "study/protocol.json": "815a580fb632a3c1e3a059aae080008427b476ffc856a839cd4dd87e69af3a38",
+    "study/vendor/SOURCES.json": "2083abe81b518f314f2d9f3c67423c30f676cf16d1d8a8bba9dc7ccd29e683f1",
+    "splits.json": "9258357fddcc7c9cd343d089e0f3e68b369323959b0bb17ac36267ddafb3f591"
+  },
+  "created_utc": "2026-12-18T07:41:37+00:00",
+  "seconds": 23.2
+}

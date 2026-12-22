@@ -1,0 +1,47 @@
+{
+  "job": "seed42_mitdb_cnn_bigru",
+  "seed": 42,
+  "dataset": "mitdb",
+  "model": "cnn_bigru",
+  "task": "beat",
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "channels": 2,
+  "input_hz": 250,
+  "input_shape": [
+    2,
+    2500
+  ],
+  "parameters": 531843,
+  "pretrained_parameters": 0,
+  "train_windows": 37216,
+  "val_windows": 11154,
+  "train_subjects": 17,
+  "val_subjects": 4,
+  "train_class_counts": [
+    33932,
+    346,
+    2938
+  ],
+  "class_weights": [
+    0.6046436429023743,
+    5.0,
+    2.0548415184020996
+  ],
+  "batch_size": 256,
+  "max_epochs": 42,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "50f636a34e8d2ef21938ec8ab0616bf6a707df59b3723704c60a2c7e4f912180",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T08:41:20+00:00"
+}

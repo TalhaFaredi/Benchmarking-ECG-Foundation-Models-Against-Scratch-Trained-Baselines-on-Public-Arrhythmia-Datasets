@@ -1,0 +1,12 @@
+{
+  "job": "seed42_ltafdb_resnet",
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.10024700228097683,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "f44c148e400520683a7d7d0eea4bb1543cf10b07fbb3f7e22c9b16f411c438c3",
+  "train_seconds": 3.2,
+  "val_seconds": 2.2,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:22:47+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "job": "seed42_icentia11k_resnet_transformer",
+  "seed": 42,
+  "dataset": "icentia11k",
+  "model": "resnet_transformer",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 1,
+  "input_hz": 250,
+  "input_shape": [
+    1,
+    2500
+  ],
+  "parameters": 980610,
+  "pretrained_parameters": 0,
+  "train_windows": 112678,
+  "val_windows": 21366,
+  "train_subjects": 353,
+  "val_subjects": 74,
+  "train_class_counts": [
+    101750,
+    10928
+  ],
+  "class_weights": [
+    0.7441103458404541,
+    2.270566463470459
+  ],
+  "batch_size": 256,
+  "max_epochs": 30,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "ee71befbe06435650d6400b610f2cf69cf68800dab41a58bdb109aed0604555c",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T12:38:47+00:00"
+}

@@ -1,0 +1,253 @@
+{
+  "dataset": "mitdb",
+  "title": "MIT-BIH Arrhythmia Database",
+  "physionet": "mitdb/1.0.0",
+  "task": "beat",
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "channels": 2,
+  "native_hz": 360,
+  "leads": "MLII + one chest lead (V1 in 40 of 44 used records; V2, V4 or V5 otherwise)",
+  "subject_unit": "patient (one record each, except records 201 and 202 which are the same patient)",
+  "split_rule": "Inter-patient de Chazal split: DS1 -> train/validation (validation = 209, 215, 223, 230), DS2 -> test",
+  "notes": [
+    "Paced records 102, 104, 107 and 217 are not used (AAMI EC57 practice).",
+    "Record 201 is excluded from training: it is the same patient as test record 202.",
+    "Record 114 stores its leads as (V5, MLII); they are swapped so that channel 0 is MLII in every record."
+  ],
+  "split_corrections": {
+    "train": {
+      "201": "same patient as test record 202"
+    }
+  },
+  "subjects": {
+    "train": [
+      "101",
+      "106",
+      "108",
+      "109",
+      "112",
+      "114",
+      "115",
+      "116",
+      "118",
+      "119",
+      "122",
+      "124",
+      "203",
+      "205",
+      "207",
+      "208",
+      "220"
+    ],
+    "val": [
+      "209",
+      "215",
+      "223",
+      "230"
+    ],
+    "test": [
+      "100",
+      "103",
+      "105",
+      "111",
+      "113",
+      "117",
+      "121",
+      "123",
+      "200",
+      "201+202",
+      "210",
+      "212",
+      "213",
+      "214",
+      "219",
+      "221",
+      "222",
+      "228",
+      "231",
+      "232",
+      "233",
+      "234"
+    ]
+  },
+  "counts": [
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "N",
+      "windows": 33932,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 33932
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "S",
+      "windows": 346,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 346
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "V",
+      "windows": 2938,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 2938
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 37216,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 37216
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "N",
+      "windows": 10056,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 10056
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "S",
+      "windows": 459,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 459
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "V",
+      "windows": 639,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 639
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 11154,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 11154
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "N",
+      "windows": 44005,
+      "subjects": 22,
+      "records": 22,
+      "scored_units": 44005
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "S",
+      "windows": 1831,
+      "subjects": 16,
+      "records": 16,
+      "scored_units": 1831
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "V",
+      "windows": 3203,
+      "subjects": 16,
+      "records": 16,
+      "scored_units": 3203
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 49039,
+      "subjects": 22,
+      "records": 22,
+      "scored_units": 49039
+    }
+  ],
+  "candidate_windows_before_training_cap": {
+    "test/N": 44005,
+    "test/S": 1831,
+    "test/V": 3203,
+    "train/N": 33932,
+    "train/S": 346,
+    "train/V": 2938,
+    "val/N": 10056,
+    "val/S": 459,
+    "val/V": 639
+  },
+  "training_cap_per_subject": null,
+  "excluded": {},
+  "windows_with_a_zeroed_channel": 0,
+  "preprocessing": {
+    "description": "Identical for every model. Band-pass the whole record at its native rate, cut the target window with a guard on both sides, resample the guarded segment to 250 Hz and to 500 Hz, drop the guard, z-score every channel of every window.",
+    "bandpass_hz": [
+      0.67,
+      40.0
+    ],
+    "bandpass_order": 4,
+    "guard_seconds": 2,
+    "flat_channel_std_mv": 0.001,
+    "storage_dtype": "float16"
+  },
+  "window_seconds": 10,
+  "rates": [
+    250,
+    500
+  ],
+  "shapes": {
+    "x250.npy": [
+      97409,
+      2,
+      2500
+    ],
+    "x500.npy": [
+      97409,
+      2,
+      5000
+    ]
+  },
+  "files": {
+    "windows.csv": "f937ba4f8f3fb16b902f0eea81d0ea784e778b5208a440f9b39c07882f6a61e0",
+    "records.csv": "2519615eaa1115d8e66d7b7ce8e72122d57b950c8fad3cede4133db821feda55",
+    "excluded.csv": "d1e879612dc7246632b3c2fa96973810ba5d78741321a9a5d61e2e28f9c7ca6b",
+    "x250.npy": "6c053054dc809827470feca47d3b651c5455a6fd887b51a2da86f3c47723d0d6",
+    "x500.npy": "57fcafa303bff53286be70d5882a04bd8a1735631db3bdd339aeacdeec181bbf"
+  },
+  "code": {
+    "study/__init__.py": "6eb50bb2f242a943ca39494ff5fe3e9af89efb11952780070d34b1752ca44b53",
+    "study/common.py": "c29bcf8fe0d1b0dc0cc5885292a669e8ad3e9978525dcc1d15d9f96180104cf3",
+    "study/datasets.py": "18032d05c69cae6ef8e190a4e995ab7a1b18b50432c6c52879ec7a031c8fbc64",
+    "study/prepare.py": "ff3c74322c5cf81108ae053b4900ccd09fd7b95dd61dc29c599635ce8ac12138",
+    "study/signals.py": "cd312f36553af182972240d7db19d791b3919f12247b8d1977e36486f814a14e",
+    "study/vendor/__init__.py": "64e0753312b1f9aa3df532b4f725e52c3d97b5a100e4a5674bdce30a26f849b2",
+    "study/vendor/cnn_bigru.py": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548",
+    "study/vendor/foundation_net1d.py": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0",
+    "study/vendor/long_transformer.py": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1",
+    "study/vendor/scratch_net1d.py": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6",
+    "study/protocol.json": "815a580fb632a3c1e3a059aae080008427b476ffc856a839cd4dd87e69af3a38",
+    "study/vendor/SOURCES.json": "2083abe81b518f314f2d9f3c67423c30f676cf16d1d8a8bba9dc7ccd29e683f1",
+    "splits.json": "9258357fddcc7c9cd343d089e0f3e68b369323959b0bb17ac36267ddafb3f591"
+  },
+  "created_utc": "2026-12-18T07:40:04+00:00",
+  "seconds": 26.4
+}

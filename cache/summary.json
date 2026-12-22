@@ -1,0 +1,608 @@
+{
+  "mitdb": [
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "N",
+      "windows": 33932,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 33932
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "S",
+      "windows": 346,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 346
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "V",
+      "windows": 2938,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 2938
+    },
+    {
+      "dataset": "mitdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 37216,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 37216
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "N",
+      "windows": 10056,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 10056
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "S",
+      "windows": 459,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 459
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "V",
+      "windows": 639,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 639
+    },
+    {
+      "dataset": "mitdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 11154,
+      "subjects": 4,
+      "records": 4,
+      "scored_units": 11154
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "N",
+      "windows": 44005,
+      "subjects": 22,
+      "records": 22,
+      "scored_units": 44005
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "S",
+      "windows": 1831,
+      "subjects": 16,
+      "records": 16,
+      "scored_units": 1831
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "V",
+      "windows": 3203,
+      "subjects": 16,
+      "records": 16,
+      "scored_units": 3203
+    },
+    {
+      "dataset": "mitdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 49039,
+      "subjects": 22,
+      "records": 22,
+      "scored_units": 49039
+    }
+  ],
+  "svdb": [
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "N",
+      "windows": 110012,
+      "subjects": 54,
+      "records": 54,
+      "scored_units": 110012
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "S",
+      "windows": 10001,
+      "subjects": 51,
+      "records": 51,
+      "scored_units": 10001
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "V",
+      "windows": 7433,
+      "subjects": 49,
+      "records": 49,
+      "scored_units": 7433
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 127446,
+      "subjects": 54,
+      "records": 54,
+      "scored_units": 127446
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "N",
+      "windows": 24423,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 24423
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "S",
+      "windows": 653,
+      "subjects": 10,
+      "records": 10,
+      "scored_units": 653
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "V",
+      "windows": 1199,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 1199
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 26275,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 26275
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "N",
+      "windows": 27005,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 27005
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "S",
+      "windows": 1486,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 1486
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "V",
+      "windows": 1255,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 1255
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 29746,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 29746
+    }
+  ],
+  "afdb": [
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "non-AF",
+      "windows": 41246,
+      "subjects": 15,
+      "records": 15,
+      "scored_units": 41246
+    },
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "AF",
+      "windows": 20996,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 20996
+    },
+    {
+      "dataset": "afdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 62242,
+      "subjects": 17,
+      "records": 17,
+      "scored_units": 62242
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "non-AF",
+      "windows": 5693,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 5693
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "AF",
+      "windows": 5353,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 5353
+    },
+    {
+      "dataset": "afdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 11046,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 11046
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "non-AF",
+      "windows": 3771,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 3771
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "AF",
+      "windows": 7275,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 7275
+    },
+    {
+      "dataset": "afdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 11046,
+      "subjects": 3,
+      "records": 3,
+      "scored_units": 11046
+    }
+  ],
+  "ltafdb": [
+    {
+      "dataset": "ltafdb",
+      "split": "train",
+      "label": "non-AF",
+      "windows": 48605,
+      "subjects": 41,
+      "records": 41,
+      "scored_units": 48605
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "train",
+      "label": "AF",
+      "windows": 67395,
+      "subjects": 57,
+      "records": 57,
+      "scored_units": 67395
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 116000,
+      "subjects": 58,
+      "records": 58,
+      "scored_units": 116000
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "val",
+      "label": "non-AF",
+      "windows": 36053,
+      "subjects": 8,
+      "records": 8,
+      "scored_units": 36053
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "val",
+      "label": "AF",
+      "windows": 69009,
+      "subjects": 13,
+      "records": 13,
+      "scored_units": 69009
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 105062,
+      "subjects": 13,
+      "records": 13,
+      "scored_units": 105062
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "test",
+      "label": "non-AF",
+      "windows": 62068,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 62068
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "test",
+      "label": "AF",
+      "windows": 45577,
+      "subjects": 13,
+      "records": 13,
+      "scored_units": 45577
+    },
+    {
+      "dataset": "ltafdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 107645,
+      "subjects": 13,
+      "records": 13,
+      "scored_units": 107645
+    }
+  ],
+  "icentia11k": [
+    {
+      "dataset": "icentia11k",
+      "split": "train",
+      "label": "non-AF",
+      "windows": 101750,
+      "subjects": 326,
+      "records": 336,
+      "scored_units": 101750
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "train",
+      "label": "AF",
+      "windows": 10928,
+      "subjects": 42,
+      "records": 42,
+      "scored_units": 10928
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "train",
+      "label": "ALL",
+      "windows": 112678,
+      "subjects": 353,
+      "records": 367,
+      "scored_units": 112678
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "val",
+      "label": "non-AF",
+      "windows": 18774,
+      "subjects": 66,
+      "records": 66,
+      "scored_units": 18774
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "val",
+      "label": "AF",
+      "windows": 2592,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 2592
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "val",
+      "label": "ALL",
+      "windows": 21366,
+      "subjects": 74,
+      "records": 75,
+      "scored_units": 21366
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "test",
+      "label": "non-AF",
+      "windows": 23587,
+      "subjects": 70,
+      "records": 72,
+      "scored_units": 23587
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "test",
+      "label": "AF",
+      "windows": 2740,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 2740
+    },
+    {
+      "dataset": "icentia11k",
+      "split": "test",
+      "label": "ALL",
+      "windows": 26327,
+      "subjects": 76,
+      "records": 78,
+      "scored_units": 26327
+    }
+  ],
+  "cinc2017": [
+    {
+      "dataset": "cinc2017",
+      "split": "train",
+      "label": "N",
+      "windows": 11781,
+      "subjects": 3553,
+      "records": 3553,
+      "scored_units": 3553
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "train",
+      "label": "A",
+      "windows": 1788,
+      "subjects": 532,
+      "records": 532,
+      "scored_units": 532
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "train",
+      "label": "O",
+      "windows": 5971,
+      "subjects": 1690,
+      "records": 1690,
+      "scored_units": 1690
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "train",
+      "label": "~",
+      "windows": 519,
+      "subjects": 193,
+      "records": 193,
+      "scored_units": 193
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "train",
+      "label": "ALL",
+      "windows": 20059,
+      "subjects": 5968,
+      "records": 5968,
+      "scored_units": 5968
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "val",
+      "label": "N",
+      "windows": 2533,
+      "subjects": 764,
+      "records": 764,
+      "scored_units": 764
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "val",
+      "label": "A",
+      "windows": 380,
+      "subjects": 108,
+      "records": 108,
+      "scored_units": 108
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "val",
+      "label": "O",
+      "windows": 1313,
+      "subjects": 364,
+      "records": 364,
+      "scored_units": 364
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "val",
+      "label": "~",
+      "windows": 127,
+      "subjects": 44,
+      "records": 44,
+      "scored_units": 44
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "val",
+      "label": "ALL",
+      "windows": 4353,
+      "subjects": 1280,
+      "records": 1280,
+      "scored_units": 1280
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "test",
+      "label": "N",
+      "windows": 2531,
+      "subjects": 759,
+      "records": 759,
+      "scored_units": 759
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "test",
+      "label": "A",
+      "windows": 384,
+      "subjects": 118,
+      "records": 118,
+      "scored_units": 118
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "test",
+      "label": "O",
+      "windows": 1234,
+      "subjects": 361,
+      "records": 361,
+      "scored_units": 361
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "test",
+      "label": "~",
+      "windows": 119,
+      "subjects": 42,
+      "records": 42,
+      "scored_units": 42
+    },
+    {
+      "dataset": "cinc2017",
+      "split": "test",
+      "label": "ALL",
+      "windows": 4268,
+      "subjects": 1280,
+      "records": 1280,
+      "scored_units": 1280
+    }
+  ]
+}

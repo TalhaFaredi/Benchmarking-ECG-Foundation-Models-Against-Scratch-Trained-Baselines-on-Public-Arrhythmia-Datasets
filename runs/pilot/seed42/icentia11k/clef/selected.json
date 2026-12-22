@@ -1,0 +1,12 @@
+{
+  "job": "seed42_icentia11k_clef",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.47411016949152546,
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "bcd3d027984796db686515eeebb9acea5094b9e3bfa31b1e79a7b1d85efb7ce0",
+  "train_seconds": 10.8,
+  "val_seconds": 5.9,
+  "pilot": true,
+  "finished_utc": "2026-12-18T08:25:06+00:00"
+}

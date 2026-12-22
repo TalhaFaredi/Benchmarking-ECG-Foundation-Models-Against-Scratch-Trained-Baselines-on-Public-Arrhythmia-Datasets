@@ -1,0 +1,34 @@
+test_every_dataset (test_study.Cache.test_every_dataset) ... ok
+test_mitdb_patient_201_202 (test_study.Cache.test_mitdb_patient_201_202) ... ok
+test_crops_cover_the_recording (test_study.CincCrops.test_crops_cover_the_recording) ... ok
+test_examples (test_study.CincCrops.test_examples) ... ok
+test_bootstrap_counts_are_reproducible (test_study.Metrics.test_bootstrap_counts_are_reproducible) ... ok
+test_bootstrap_equals_explicit_resampling (test_study.Metrics.test_bootstrap_equals_explicit_resampling) ... ok
+test_bootstrap_without_resampling_gives_the_point_estimate (test_study.Metrics.test_bootstrap_without_resampling_gives_the_point_estimate) ... ok
+test_cinc_recordings_average_their_crops (test_study.Metrics.test_cinc_recordings_average_their_crops) ... ok
+test_interval_and_p_value_edge_cases (test_study.Metrics.test_interval_and_p_value_edge_cases) ... ok
+test_summarize_matches_sklearn (test_study.Metrics.test_summarize_matches_sklearn) ... ok
+test_saved_weights_reload_exactly (test_study.Models.test_saved_weights_reload_exactly) ... ok
+test_shapes_for_native_leads_and_every_task (test_study.Models.test_shapes_for_native_leads_and_every_task) ... ok
+test_two_identical_leads_reproduce_the_released_one_lead_features (test_study.Models.test_two_identical_leads_reproduce_the_released_one_lead_features) ... ok
+test_af_rule_thresholds (test_study.RhythmAnnotations.test_af_rule_thresholds) ... ok
+test_icentia_style_brackets_leave_gaps_and_zero_length_tokens (test_study.RhythmAnnotations.test_icentia_style_brackets_leave_gaps_and_zero_length_tokens) ... ok
+test_mit_style_tokens_change_the_rhythm (test_study.RhythmAnnotations.test_mit_style_tokens_change_the_rhythm) ... ok
+test_non_rhythm_notes_are_ignored (test_study.RhythmAnnotations.test_non_rhythm_notes_are_ignored) ... ok
+test_window_fractions (test_study.RhythmAnnotations.test_window_fractions) ... ok
+test_holm_adjustment (test_study.Runner.test_holm_adjustment) ... ok
+test_jobs_and_claims (test_study.Runner.test_jobs_and_claims) ... ok
+test_bandpass_response (test_study.Signals.test_bandpass_response) ... ok
+test_both_rates_show_the_same_ten_seconds (test_study.Signals.test_both_rates_show_the_same_ten_seconds) ... ok
+test_zscore_flat_and_missing_leads (test_study.Signals.test_zscore_flat_and_missing_leads) ... ok
+test_epoch_caps (test_study.Splits.test_epoch_caps) ... ok
+test_subjects_are_disjoint_and_201_is_not_trained_on (test_study.Splits.test_subjects_are_disjoint_and_201_is_not_trained_on) ... ok
+test_1_runs_are_bit_identical (test_study.Training.test_1_runs_are_bit_identical) ... ok
+test_2_resumed_run_equals_uninterrupted_run (test_study.Training.test_2_resumed_run_equals_uninterrupted_run) ... ok
+test_3_single_test_evaluation (test_study.Training.test_3_single_test_evaluation) ... ok
+test_class_stratified_and_deterministic (test_study.TrainingCap.test_class_stratified_and_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 35.354s
+
+OK

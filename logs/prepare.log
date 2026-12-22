@@ -1,0 +1,72 @@
+﻿16:40:31 svdb: indexing windows
+16:40:35 svdb: 183,467 windows to compute (0 excluded by the annotation rule)
+16:40:48   svdb: signals 7/78 records
+16:40:48   svdb: signals 14/78 records
+16:40:49   svdb: signals 21/78 records
+16:40:49   svdb: signals 28/78 records
+16:40:55   svdb: signals 35/78 records
+16:40:56   svdb: signals 42/78 records
+16:40:58   svdb: signals 49/78 records
+16:40:58   svdb: signals 56/78 records
+16:40:58   svdb: signals 63/78 records
+16:41:00   svdb: signals 70/78 records
+16:41:01   svdb: signals 77/78 records
+16:41:01   svdb: signals 78/78 records
+16:41:14 svdb: done in 42s -> 183,467 windows, excluded {}
+16:41:14 afdb: indexing windows
+16:41:16 afdb: 84,334 windows to compute (0 excluded by the annotation rule)
+16:41:29   afdb: signals 2/23 records
+16:41:31   afdb: signals 4/23 records
+16:41:31   afdb: signals 6/23 records
+16:41:31   afdb: signals 8/23 records
+16:41:31   afdb: signals 10/23 records
+16:41:31   afdb: signals 12/23 records
+16:41:31   afdb: signals 14/23 records
+16:41:31   afdb: signals 16/23 records
+16:41:31   afdb: signals 18/23 records
+16:41:31   afdb: signals 20/23 records
+16:41:31   afdb: signals 22/23 records
+16:41:31   afdb: signals 23/23 records
+16:41:37 afdb: done in 23s -> 84,334 windows, excluded {}
+16:41:37 cinc2017: indexing windows
+16:41:43 cinc2017: 28,680 windows to compute (0 excluded by the annotation rule)
+16:41:51   cinc2017: signals 852/8528 records
+16:41:52   cinc2017: signals 1704/8528 records
+16:41:54   cinc2017: signals 2556/8528 records
+16:41:57   cinc2017: signals 3408/8528 records
+16:41:59   cinc2017: signals 4260/8528 records
+16:42:01   cinc2017: signals 5112/8528 records
+16:42:03   cinc2017: signals 5964/8528 records
+16:42:07   cinc2017: signals 6816/8528 records
+16:42:09   cinc2017: signals 7668/8528 records
+16:42:11   cinc2017: signals 8520/8528 records
+16:42:11   cinc2017: signals 8528/8528 records
+16:42:13 cinc2017: done in 36s -> 28,680 windows, excluded {}
+16:42:13 icentia11k: indexing windows
+16:42:19 icentia11k: 160,371 windows to compute (60,861 excluded by the annotation rule)
+16:42:26   icentia11k: signals 52/520 records
+16:42:27   icentia11k: signals 104/520 records
+16:42:27   icentia11k: signals 156/520 records
+16:42:28   icentia11k: signals 208/520 records
+16:42:29   icentia11k: signals 260/520 records
+16:42:30   icentia11k: signals 312/520 records
+16:42:30   icentia11k: signals 364/520 records
+16:42:31   icentia11k: signals 416/520 records
+16:42:32   icentia11k: signals 468/520 records
+16:42:32   icentia11k: signals 520/520 records
+16:42:40 icentia11k: done in 27s -> 160,371 windows, excluded {'rhythm_not_annotated': 60861}
+16:42:40 ltafdb: indexing windows
+16:42:49 ltafdb: 328,729 windows to compute (9,243 excluded by the annotation rule)
+16:43:15   ltafdb: signals 8/84 records
+16:43:15   ltafdb: signals 16/84 records
+16:43:19   ltafdb: signals 24/84 records
+16:43:25   ltafdb: signals 32/84 records
+16:43:37   ltafdb: signals 40/84 records
+16:43:40   ltafdb: signals 48/84 records
+16:43:49   ltafdb: signals 56/84 records
+16:43:53   ltafdb: signals 64/84 records
+16:43:53   ltafdb: signals 72/84 records
+16:44:00   ltafdb: signals 80/84 records
+16:44:01   ltafdb: signals 84/84 records
+16:44:44 ltafdb: done in 124s -> 328,707 windows, excluded {'rhythm_not_annotated': 9243, 'no_usable_channel': 22}
+16:44:44 all requested datasets are prepared

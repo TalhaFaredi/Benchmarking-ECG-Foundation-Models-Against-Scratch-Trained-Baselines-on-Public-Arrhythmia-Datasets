@@ -1,0 +1,32 @@
+2026-12-18 16:57:05 worker 0 started (pid 24884), log: runs\pilot\logs\worker0.log
+2026-12-18 16:57:25 worker 1 started (pid 29640), log: runs\pilot\logs\worker1.log
+2026-12-18 16:57:25 0/30 jobs done | w0: train seed42_mitdb_ecgfounder epoch 2/3
+2026-12-18 17:01:55 all workers finished: 30/30 jobs done | w0: idle | w1: idle
+2026-12-18 17:02:06 benchmark {'model': 'resnet', 'channels': 1, 'train_windows_per_s': 4014, 'infer_windows_per_s': 21187, 'train_peak_gib': 1.51}
+2026-12-18 17:02:08 benchmark {'model': 'resnet', 'channels': 2, 'train_windows_per_s': 4129, 'infer_windows_per_s': 20490, 'train_peak_gib': 1.51}
+2026-12-18 17:02:12 benchmark {'model': 'resnet_transformer', 'channels': 1, 'train_windows_per_s': 2268, 'infer_windows_per_s': 8217, 'train_peak_gib': 3.59}
+2026-12-18 17:02:17 benchmark {'model': 'resnet_transformer', 'channels': 2, 'train_windows_per_s': 2265, 'infer_windows_per_s': 8810, 'train_peak_gib': 3.6}
+2026-12-18 17:02:18 benchmark {'model': 'cnn_bigru', 'channels': 1, 'train_windows_per_s': 9572, 'infer_windows_per_s': 35159, 'train_peak_gib': 1.82}
+2026-12-18 17:02:20 benchmark {'model': 'cnn_bigru', 'channels': 2, 'train_windows_per_s': 9501, 'infer_windows_per_s': 35793, 'train_peak_gib': 1.82}
+2026-12-18 17:02:29 benchmark {'model': 'ecgfounder', 'channels': 1, 'train_windows_per_s': 1329, 'infer_windows_per_s': 4004, 'train_peak_gib': 6.96}
+2026-12-18 17:02:38 benchmark {'model': 'ecgfounder', 'channels': 2, 'train_windows_per_s': 1341, 'infer_windows_per_s': 4016, 'train_peak_gib': 6.96}
+2026-12-18 17:02:48 benchmark {'model': 'clef', 'channels': 1, 'train_windows_per_s': 1322, 'infer_windows_per_s': 3959, 'train_peak_gib': 6.96}
+2026-12-18 17:02:58 benchmark {'model': 'clef', 'channels': 2, 'train_windows_per_s': 1315, 'infer_windows_per_s': 4034, 'train_peak_gib': 6.96}
+2026-12-18 17:02:58 PILOT PASSED. Upper bound of the full run (one job at a time, no early stopping): 30.4 h
+
+===== 2026-12-18T08:20:39+00:00 pilot runner started (pid 31924) =====
+2026-12-18 17:20:40 worker 0 started (pid 21824), log: runs\pilot\logs\worker0.log
+2026-12-18 17:21:00 worker 1 started (pid 21900), log: runs\pilot\logs\worker1.log
+2026-12-18 17:21:00 0/30 jobs done | w0: validate seed42_mitdb_ecgfounder epoch 2/3
+2026-12-18 17:25:20 all workers finished: 30/30 jobs done | w0: idle | w1: idle
+2026-12-18 17:25:30 benchmark {'model': 'resnet', 'channels': 1, 'train_windows_per_s': 4034, 'infer_windows_per_s': 20874, 'train_peak_gib': 1.51}
+2026-12-18 17:25:33 benchmark {'model': 'resnet', 'channels': 2, 'train_windows_per_s': 4204, 'infer_windows_per_s': 21433, 'train_peak_gib': 1.51}
+2026-12-18 17:25:37 benchmark {'model': 'resnet_transformer', 'channels': 1, 'train_windows_per_s': 2306, 'infer_windows_per_s': 8831, 'train_peak_gib': 3.59}
+2026-12-18 17:25:42 benchmark {'model': 'resnet_transformer', 'channels': 2, 'train_windows_per_s': 2310, 'infer_windows_per_s': 8927, 'train_peak_gib': 3.6}
+2026-12-18 17:25:43 benchmark {'model': 'cnn_bigru', 'channels': 1, 'train_windows_per_s': 9614, 'infer_windows_per_s': 36210, 'train_peak_gib': 1.82}
+2026-12-18 17:25:44 benchmark {'model': 'cnn_bigru', 'channels': 2, 'train_windows_per_s': 9607, 'infer_windows_per_s': 35538, 'train_peak_gib': 1.82}
+2026-12-18 17:25:54 benchmark {'model': 'ecgfounder', 'channels': 1, 'train_windows_per_s': 1345, 'infer_windows_per_s': 4020, 'train_peak_gib': 6.96}
+2026-12-18 17:26:03 benchmark {'model': 'ecgfounder', 'channels': 2, 'train_windows_per_s': 1348, 'infer_windows_per_s': 4060, 'train_peak_gib': 6.96}
+2026-12-18 17:26:12 benchmark {'model': 'clef', 'channels': 1, 'train_windows_per_s': 1342, 'infer_windows_per_s': 4015, 'train_peak_gib': 6.96}
+2026-12-18 17:26:22 benchmark {'model': 'clef', 'channels': 2, 'train_windows_per_s': 1346, 'infer_windows_per_s': 4054, 'train_peak_gib': 6.96}
+2026-12-18 17:26:22 PILOT PASSED. Upper bound of the full run (one job at a time, no early stopping): 32.8 h

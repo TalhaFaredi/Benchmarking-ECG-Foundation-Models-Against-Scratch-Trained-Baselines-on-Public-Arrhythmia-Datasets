@@ -1,0 +1,12 @@
+{
+  "job": "seed43_cinc2017_ecgfounder",
+  "best_epoch": 20,
+  "best_val_macro_f1": 0.7100877915510067,
+  "epochs_run": 26,
+  "stopped_early": true,
+  "best_sha256": "e00333e1f1fdbf723ba0a16a6b1fb3492a318dacacd7c32a84782c823d36b8e9",
+  "train_seconds": 1107.5,
+  "val_seconds": 84.9,
+  "pilot": false,
+  "finished_utc": "2026-12-19T03:09:34+00:00"
+}

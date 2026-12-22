@@ -1,0 +1,45 @@
+{
+  "job": "seed42_afdb_clef",
+  "seed": 42,
+  "dataset": "afdb",
+  "model": "clef",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 2,
+  "input_hz": 500,
+  "input_shape": [
+    2,
+    5000
+  ],
+  "parameters": 30657074,
+  "pretrained_parameters": 30655024,
+  "train_windows": 62242,
+  "val_windows": 11046,
+  "train_subjects": 17,
+  "val_subjects": 3,
+  "train_class_counts": [
+    41246,
+    20996
+  ],
+  "class_weights": [
+    0.8686320781707764,
+    1.217470645904541
+  ],
+  "batch_size": 256,
+  "max_epochs": 30,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 2,
+  "learning_rates": {
+    "new": 0.0003,
+    "pretrained": 1e-05
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "4f86c616ca99f4df402d947b78641b267fec995d927f2afc9f266972b9fcb636",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T13:11:22+00:00"
+}

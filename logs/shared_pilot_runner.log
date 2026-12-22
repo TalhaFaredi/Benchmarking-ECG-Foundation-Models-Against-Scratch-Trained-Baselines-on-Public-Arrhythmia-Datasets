@@ -1,0 +1,7 @@
+
+===== 2026-12-21T02:20:57+00:00 shared_pilot runner started (pid 22480) =====
+2026-12-21 11:20:57 worker 0 started (pid 28812), log: runs\shared_pilot\logs\worker0.log
+2026-12-21 11:21:17 worker 1 started (pid 24220), log: runs\shared_pilot\logs\worker1.log
+2026-12-21 11:21:17 0/5 fits done | w0: loading shared_seed42_ecgfounder epoch 0/?
+2026-12-21 11:24:07 all workers finished: 5/5 fits done | w0: idle | w1: idle
+2026-12-21 11:24:08 SHARED PILOT PASSED

@@ -1,0 +1,23 @@
+{
+  "python": "3.14.11",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cudnn": 92400,
+  "gpu": "NVIDIA RTX A6000",
+  "gpu_memory_gib": 48.0,
+  "gpu_driver": "596.71",
+  "cpu": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+  "logical_cpus": 36,
+  "ram_gib": 63.7,
+  "os": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "wfdb": "6.3.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2"
+  },
+  "cublas_workspace_config": ":4096:8"
+}

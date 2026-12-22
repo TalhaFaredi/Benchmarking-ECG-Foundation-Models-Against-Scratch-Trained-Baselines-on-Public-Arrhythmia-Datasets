@@ -1,0 +1,44 @@
+{
+  "job": "seed44_ltafdb_resnet_transformer",
+  "seed": 44,
+  "dataset": "ltafdb",
+  "model": "resnet_transformer",
+  "task": "af",
+  "labels": [
+    "non-AF",
+    "AF"
+  ],
+  "channels": 2,
+  "input_hz": 250,
+  "input_shape": [
+    2,
+    2500
+  ],
+  "parameters": 981634,
+  "pretrained_parameters": 0,
+  "train_windows": 116000,
+  "val_windows": 105062,
+  "train_subjects": 58,
+  "val_subjects": 13,
+  "train_class_counts": [
+    48605,
+    67395
+  ],
+  "class_weights": [
+    1.0923794507980347,
+    0.9276841878890991
+  ],
+  "batch_size": 256,
+  "max_epochs": 30,
+  "min_epochs": 5,
+  "patience": 6,
+  "head_warmup_epochs": 0,
+  "learning_rates": {
+    "new": 0.0003
+  },
+  "pilot": false,
+  "cache_manifest_sha256": "421205153e337bc70c114d356ca40ae802d74d1d7e748aa2b7bb2adaea158d36",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.14.1+cu130",
+  "started_utc": "2026-12-18T20:26:36+00:00"
+}

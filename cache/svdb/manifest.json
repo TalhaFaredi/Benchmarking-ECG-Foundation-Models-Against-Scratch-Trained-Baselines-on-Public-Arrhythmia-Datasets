@@ -1,0 +1,280 @@
+{
+  "dataset": "svdb",
+  "title": "MIT-BIH Supraventricular Arrhythmia Database",
+  "physionet": "svdb/1.0.0",
+  "task": "beat",
+  "labels": [
+    "N",
+    "S",
+    "V"
+  ],
+  "channels": 2,
+  "native_hz": 128,
+  "leads": "two Holter leads (ECG1, ECG2; lead positions not documented)",
+  "subject_unit": "patient (one record each)",
+  "split_rule": "Random 70/15/15 by record, seed 42",
+  "notes": [],
+  "split_corrections": {},
+  "subjects": {
+    "train": [
+      "801",
+      "802",
+      "803",
+      "805",
+      "806",
+      "808",
+      "809",
+      "810",
+      "811",
+      "812",
+      "820",
+      "821",
+      "822",
+      "823",
+      "826",
+      "827",
+      "829",
+      "840",
+      "847",
+      "848",
+      "849",
+      "851",
+      "852",
+      "853",
+      "855",
+      "856",
+      "858",
+      "860",
+      "861",
+      "862",
+      "863",
+      "864",
+      "865",
+      "866",
+      "868",
+      "869",
+      "870",
+      "871",
+      "872",
+      "874",
+      "878",
+      "879",
+      "880",
+      "881",
+      "882",
+      "883",
+      "884",
+      "885",
+      "886",
+      "888",
+      "889",
+      "890",
+      "891",
+      "892"
+    ],
+    "val": [
+      "804",
+      "807",
+      "824",
+      "841",
+      "843",
+      "844",
+      "846",
+      "873",
+      "875",
+      "887",
+      "893",
+      "894"
+    ],
+    "test": [
+      "800",
+      "825",
+      "828",
+      "842",
+      "845",
+      "850",
+      "854",
+      "857",
+      "859",
+      "867",
+      "876",
+      "877"
+    ]
+  },
+  "counts": [
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "N",
+      "windows": 110012,
+      "subjects": 54,
+      "records": 54,
+      "scored_units": 110012
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "S",
+      "windows": 10001,
+      "subjects": 51,
+      "records": 51,
+      "scored_units": 10001
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "V",
+      "windows": 7433,
+      "subjects": 49,
+      "records": 49,
+      "scored_units": 7433
+    },
+    {
+      "dataset": "svdb",
+      "split": "train",
+      "label": "ALL",
+      "windows": 127446,
+      "subjects": 54,
+      "records": 54,
+      "scored_units": 127446
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "N",
+      "windows": 24423,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 24423
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "S",
+      "windows": 653,
+      "subjects": 10,
+      "records": 10,
+      "scored_units": 653
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "V",
+      "windows": 1199,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 1199
+    },
+    {
+      "dataset": "svdb",
+      "split": "val",
+      "label": "ALL",
+      "windows": 26275,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 26275
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "N",
+      "windows": 27005,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 27005
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "S",
+      "windows": 1486,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 1486
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "V",
+      "windows": 1255,
+      "subjects": 9,
+      "records": 9,
+      "scored_units": 1255
+    },
+    {
+      "dataset": "svdb",
+      "split": "test",
+      "label": "ALL",
+      "windows": 29746,
+      "subjects": 12,
+      "records": 12,
+      "scored_units": 29746
+    }
+  ],
+  "candidate_windows_before_training_cap": {
+    "test/N": 27005,
+    "test/S": 1486,
+    "test/V": 1255,
+    "train/N": 110012,
+    "train/S": 10001,
+    "train/V": 7433,
+    "val/N": 24423,
+    "val/S": 653,
+    "val/V": 1199
+  },
+  "training_cap_per_subject": null,
+  "excluded": {},
+  "windows_with_a_zeroed_channel": 0,
+  "preprocessing": {
+    "description": "Identical for every model. Band-pass the whole record at its native rate, cut the target window with a guard on both sides, resample the guarded segment to 250 Hz and to 500 Hz, drop the guard, z-score every channel of every window.",
+    "bandpass_hz": [
+      0.67,
+      40.0
+    ],
+    "bandpass_order": 4,
+    "guard_seconds": 2,
+    "flat_channel_std_mv": 0.001,
+    "storage_dtype": "float16"
+  },
+  "window_seconds": 10,
+  "rates": [
+    250,
+    500
+  ],
+  "shapes": {
+    "x250.npy": [
+      183467,
+      2,
+      2500
+    ],
+    "x500.npy": [
+      183467,
+      2,
+      5000
+    ]
+  },
+  "files": {
+    "windows.csv": "0f33e3634bdaf03997ecf0a3086cb0ca0e243f1e21fb78c54d97df39b69ef013",
+    "records.csv": "7b08495775c93c17d2b59f708f7f199b4fc670a64926cd417dbaa29fd14c99cf",
+    "excluded.csv": "d1e879612dc7246632b3c2fa96973810ba5d78741321a9a5d61e2e28f9c7ca6b",
+    "x250.npy": "18b74462bc0511e9710ce686019854bc77297dbce090d12eb2e043636d33a1b9",
+    "x500.npy": "f2d52b61be44078eb8f304286b5878623b9f43d4126c1a395882258456459d52"
+  },
+  "code": {
+    "study/__init__.py": "6eb50bb2f242a943ca39494ff5fe3e9af89efb11952780070d34b1752ca44b53",
+    "study/common.py": "c29bcf8fe0d1b0dc0cc5885292a669e8ad3e9978525dcc1d15d9f96180104cf3",
+    "study/datasets.py": "18032d05c69cae6ef8e190a4e995ab7a1b18b50432c6c52879ec7a031c8fbc64",
+    "study/prepare.py": "ff3c74322c5cf81108ae053b4900ccd09fd7b95dd61dc29c599635ce8ac12138",
+    "study/signals.py": "cd312f36553af182972240d7db19d791b3919f12247b8d1977e36486f814a14e",
+    "study/vendor/__init__.py": "64e0753312b1f9aa3df532b4f725e52c3d97b5a100e4a5674bdce30a26f849b2",
+    "study/vendor/cnn_bigru.py": "4eb7734b49686094df6631bccacf86fb8e5f06ba66cbb9f0b445607a42650548",
+    "study/vendor/foundation_net1d.py": "1c12731f482f6040002a862d93003d271c398664a287fe11a0a030e67d7eeba0",
+    "study/vendor/long_transformer.py": "5159280037b912d82ad43fb694845efea40acc98644f3c40ef808bfefba5bfd1",
+    "study/vendor/scratch_net1d.py": "dfadc19814fced677b0ffc3d2a9d6ae9c73c491957772fba221623cea0326dd6",
+    "study/protocol.json": "815a580fb632a3c1e3a059aae080008427b476ffc856a839cd4dd87e69af3a38",
+    "study/vendor/SOURCES.json": "2083abe81b518f314f2d9f3c67423c30f676cf16d1d8a8bba9dc7ccd29e683f1",
+    "splits.json": "9258357fddcc7c9cd343d089e0f3e68b369323959b0bb17ac36267ddafb3f591"
+  },
+  "created_utc": "2026-12-18T07:41:14+00:00",
+  "seconds": 42.3
+}

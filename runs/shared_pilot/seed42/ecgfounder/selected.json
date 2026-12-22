@@ -1,0 +1,20 @@
+{
+  "job": "shared_seed42_ecgfounder",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.5707444195582554,
+  "best_val_macro_f1_per_dataset": {
+    "mitdb": 0.3181755660091882,
+    "svdb": 0.32583180790352106,
+    "afdb": 0.8643373420555989,
+    "ltafdb": 0.9902133333034395,
+    "icentia11k": 0.6561479708667582,
+    "cinc2017": 0.26976049721102646
+  },
+  "epochs_run": 3,
+  "stopped_early": false,
+  "best_sha256": "0056e59ab26227f12cadbc3171567b00a370d527c96c6c5598b5063330e5d560",
+  "train_seconds": 12.2,
+  "val_seconds": 35.9,
+  "pilot": true,
+  "finished_utc": "2026-12-21T02:22:37+00:00"
+}
